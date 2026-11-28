@@ -275,6 +275,7 @@
       if (h.indexOf('app.forkcast.tech/register') !== -1) gtag('event', 'sign_up_click', { link_url: h });
       else if (h.indexOf('wa.me/') !== -1) gtag('event', 'contact_whatsapp', { link_url: h });
       else if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { link_url: h });
+      else if (h === '/demo') gtag('event', 'demo_click', { link_url: h });
     });
     // Aviso de cookies: se muestra hasta que el visitante elige
     document.addEventListener('DOMContentLoaded', function () {
@@ -359,7 +360,7 @@
           Empezar gratis
           <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
-        <a href="https://wa.me/59898361013?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-3.5 text-white font-semibold rounded-xl border border-gray-600 hover:border-brand-gold hover:text-brand-gold transition-colors">
+        <a href="/demo" class="inline-flex items-center justify-center px-8 py-3.5 text-white font-semibold rounded-xl border border-gray-600 hover:border-brand-gold hover:text-brand-gold transition-colors">
           Solicitá una demo
         </a>
       </div>
@@ -760,7 +761,7 @@
             <i data-lucide="chevron-down" class="w-5 h-5 text-brand-gold shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
           </summary>
           <div class="px-6 pb-6 text-sm text-gray-500 leading-relaxed">
-            Escribinos por <a href="https://wa.me/59898361013?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20ForkCast" target="_blank" rel="noopener" class="text-brand-gold hover:underline">WhatsApp</a> o a <a href="mailto:leandro@forkcast.tech" class="text-brand-gold hover:underline">leandro@forkcast.tech</a> para agendar una demo de 30 minutos. Te mostramos la plataforma con datos de tu negocio y podés estar operativo el mismo día.
+            <a href="/demo" class="text-brand-gold hover:underline">Pedí una demo acá</a>, o escribinos por <a href="https://wa.me/59898361013?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20ForkCast" target="_blank" rel="noopener" class="text-brand-gold hover:underline">WhatsApp</a> o a <a href="mailto:leandro@forkcast.tech" class="text-brand-gold hover:underline">leandro@forkcast.tech</a>. La demo dura 30 minutos. Te mostramos la plataforma con datos de tu negocio y podés estar operativo el mismo día.
           </div>
         </details>
       </div>
@@ -857,7 +858,10 @@
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 animate-on-scroll">
       <h2 class="text-3xl sm:text-4xl font-bold text-white">Llevá tu restaurante al siguiente nivel</h2>
       <p class="mt-4 text-lg text-gray-400 leading-relaxed">Sumate a ForkCast y empezá a tomar decisiones basadas en datos. Sin complicaciones.</p>
-      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+      <div class="mt-10 flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
+        <a href="/demo" class="inline-flex items-center justify-center px-8 py-3.5 bg-brand-gold text-brand-darker font-semibold rounded-xl hover:bg-brand-gold-light transition-colors shadow-lg shadow-brand-gold/20">
+          Pedí una demo
+        </a>
         <a href="mailto:leandro@forkcast.tech" class="inline-flex items-center justify-center px-8 py-3.5 bg-white text-brand-dark font-semibold rounded-xl hover:bg-brand-light transition-colors shadow-lg">
           <svg class="mr-2 w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           leandro@forkcast.tech

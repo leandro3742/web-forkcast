@@ -65,6 +65,11 @@
       "source": "/guia-gestion-proveedores.html",
       "destination": "/guia-gestion-proveedores",
       "permanent": true
+    },
+    {
+      "source": "/demo.html",
+      "destination": "/demo",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -95,6 +100,14 @@
     {
       "source": "/guia-gestion-proveedores",
       "destination": "/guia-gestion-proveedores.html"
+    },
+    {
+      "source": "/demo",
+      "destination": "/demo.html"
+    },
+    {
+      "source": "/demo/gracias",
+      "destination": "/demo-gracias.html"
     }
   ]
 }
