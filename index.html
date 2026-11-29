@@ -75,9 +75,9 @@
       {
         "@type": "Offer",
         "name": "Plan Proveedores",
-        "price": "100",
+        "price": "0",
         "priceCurrency": "USD",
-        "description": "Hasta 10 clientes activos; USD 5 por cliente del 11 al 50 y USD 3 desde el 51. Catálogo, listas por cliente, pedidos por WhatsApp y web, entregas",
+        "description": "Gratis hasta 3 clientes activos por mes. Desde 4, USD 10 por cliente activo hasta 10; USD 5 por cliente del 11 al 50 y USD 3 desde el 51. Catálogo, listas por cliente, pedidos por WhatsApp y web, entregas",
         "billingDuration": "P1M"
       }
     ],
@@ -119,7 +119,7 @@
         "name": "¿Cuánto cuesta ForkCast?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Para restaurantes: Gratis para comprarle a tus proveedores en ForkCast, Básico USD 20/mes (todas tus compras en un lugar), Pro USD 40/mes (comparador y alertas de precios) e Integral USD 60/mes (compra sugerida). Para cadenas y franquicias, precio a medida según la cantidad de locales. Para proveedores: USD 100/mes con hasta 10 clientes activos, más USD 5 por cliente del 11 al 50 y USD 3 desde el 51."
+          "text": "Para restaurantes: Gratis para comprarle a tus proveedores en ForkCast, Básico USD 20/mes (todas tus compras en un lugar), Pro USD 40/mes (comparador y alertas de precios) e Integral USD 60/mes (compra sugerida). Para cadenas y franquicias, precio a medida según la cantidad de locales. Para proveedores: gratis hasta 3 clientes activos por mes; desde el cuarto, USD 10 por cliente activo hasta 10 (4 clientes, USD 40; 10 clientes, USD 100), más USD 5 por cliente del 11 al 50 y USD 3 desde el 51. Al crear tu cuenta de restaurante tenés 14 días gratis con todo, sin cargar un medio de pago."
         }
       },
       {
@@ -594,6 +594,7 @@
             <span class="text-gray-400 text-sm"> / mes</span>
           </div>
           <p class="mt-2 text-sm text-gray-400">Todas tus compras en un solo lugar</p>
+          <p class="mt-1 text-xs font-semibold text-brand-gold">14 días gratis</p>
           <hr class="my-4 border-brand-circle/30">
           <ul class="space-y-2 text-sm text-gray-300 flex-1">
             <li class="flex items-start gap-2"><span class="text-brand-gold mt-0.5">✓</span> Todo lo del plan Gratis</li>
@@ -611,6 +612,7 @@
             <span class="text-gray-400 text-sm"> / mes</span>
           </div>
           <p class="mt-2 text-sm text-gray-400">¿Estás pagando de más?</p>
+          <p class="mt-1 text-xs font-semibold text-brand-gold">14 días gratis</p>
           <hr class="my-4 border-brand-circle/30">
           <ul class="space-y-2 text-sm text-gray-300 flex-1">
             <li class="flex items-start gap-2"><span class="text-brand-gold mt-0.5">✓</span> Todo lo del Plan Básico</li>
@@ -628,6 +630,7 @@
             <span class="text-gray-400 text-sm"> / mes</span>
           </div>
           <p class="mt-2 text-sm text-gray-400">¿Qué tenés que pedir?</p>
+          <p class="mt-1 text-xs font-semibold text-brand-gold">14 días gratis</p>
           <hr class="my-4 border-brand-circle/30">
           <ul class="space-y-2 text-sm text-gray-300 flex-1">
             <li class="flex items-start gap-2"><span class="text-brand-gold mt-0.5">✓</span> Todo lo del Plan Pro</li>
@@ -638,6 +641,7 @@
           </ul>
           <a href="https://wa.me/59898361013?text=Hola%2C%20me%20interesa%20el%20Plan%20Integral%20para%20restaurantes" target="_blank" rel="noopener" class="mt-6 block text-center px-4 py-2.5 rounded-lg border border-brand-gold/40 text-brand-gold hover:bg-brand-gold hover:text-brand-dark text-sm font-semibold transition-all duration-300">Elegir plan</a>
         </div>
+        <p class="animate-on-scroll sm:col-span-2 lg:col-span-4 text-sm text-gray-500 text-center max-w-3xl mx-auto">Cuando creás tu cuenta tenés 14 días gratis con todo lo del Plan Integral, sin cargar un medio de pago. Antes de que termine la prueba elegís un plan y pagás. Si no, después de 7 días de gracia quedás en el plan Gratis y conservás tus datos. Se paga por mes en USD con dLocal Go: tarjeta con débito automático o link de pago. Cancelás cuando quieras desde Mi plan.</p>
       </div>
 
       <!-- Franquicias pricing -->
@@ -666,12 +670,15 @@
         <div class="animate-on-scroll p-8 rounded-2xl bg-brand-dark text-white text-center">
           <span class="text-sm text-brand-gold font-semibold">Plan Proveedores</span>
           <div class="mt-3">
-            <span class="text-5xl font-bold">USD 100</span>
-            <span class="text-gray-400 text-sm"> / mes</span>
+            <span class="text-5xl font-bold">Gratis</span>
           </div>
-          <p class="mt-2 text-sm text-gray-400">Incluye hasta 10 clientes activos</p>
+          <p class="mt-2 text-sm text-gray-400">Hasta 3 clientes activos por mes</p>
           <div class="mt-6 p-4 rounded-xl bg-brand-darker">
-            <div class="grid grid-cols-2 gap-4 text-center">
+            <div class="grid grid-cols-3 gap-4 text-center">
+              <div>
+                <p class="text-white font-bold text-lg">USD 10</p>
+                <p class="text-gray-400 text-xs">por cliente, si tenés de 4 a 10</p>
+              </div>
               <div>
                 <p class="text-white font-bold text-lg">+USD 5</p>
                 <p class="text-gray-400 text-xs">por cliente, del 11 al 50</p>
@@ -681,8 +688,9 @@
                 <p class="text-gray-400 text-xs">por cliente, desde el 51</p>
               </div>
             </div>
+            <p class="mt-4 pt-3 border-t border-brand-circle/30 text-xs text-gray-300">4 clientes: USD 40 · 10 clientes: USD 100 · 13 clientes: USD 115 · 50 clientes: USD 300</p>
           </div>
-          <p class="mt-3 text-xs text-gray-400">Solo contamos los clientes que te compraron en el mes. Tus clientes piden gratis.</p>
+          <p class="mt-3 text-xs text-gray-400">Solo contamos los clientes que te compraron en el mes. Los meses con 3 o menos no pagás. Tus clientes piden gratis.</p>
           <hr class="my-6 border-brand-circle/30">
           <ul class="space-y-2 text-sm text-gray-300 text-left max-w-sm mx-auto">
             <li class="flex items-start gap-2"><span class="text-brand-gold mt-0.5">✓</span> Catálogo digital con stock</li>
@@ -751,7 +759,7 @@
             <i data-lucide="chevron-down" class="w-5 h-5 text-brand-gold shrink-0 transition-transform duration-300 group-open:rotate-180"></i>
           </summary>
           <div class="px-6 pb-6 text-sm text-gray-500 leading-relaxed">
-            Para restaurantes: Gratis para comprarle a tus proveedores en ForkCast, Básico USD 20/mes (todas tus compras en un lugar), Pro USD 40/mes (comparador y alertas de precios) e Integral USD 60/mes (compra sugerida). Para cadenas y franquicias, precio a medida según la cantidad de locales. Para proveedores: USD 100/mes con hasta 10 clientes activos, más USD 5 por cliente del 11 al 50 y USD 3 desde el 51. <a href="#precios" class="text-brand-gold hover:underline">Ver planes completos</a>.
+            Para restaurantes: Gratis para comprarle a tus proveedores en ForkCast, Básico USD 20/mes (todas tus compras en un lugar), Pro USD 40/mes (comparador y alertas de precios) e Integral USD 60/mes (compra sugerida). Para cadenas y franquicias, precio a medida según la cantidad de locales. Para proveedores: gratis hasta 3 clientes activos por mes; desde el cuarto, USD 10 por cliente activo hasta 10 (4 clientes, USD 40; 10 clientes, USD 100), más USD 5 por cliente del 11 al 50 y USD 3 desde el 51. Al crear tu cuenta de restaurante tenés 14 días gratis con todo, sin cargar un medio de pago. <a href="#precios" class="text-brand-gold hover:underline">Ver planes completos</a>.
           </div>
         </details>
         <details class="animate-on-scroll group rounded-2xl border border-gray-200 overflow-hidden">

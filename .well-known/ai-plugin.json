@@ -3,7 +3,7 @@
   "name_for_human": "ForkCast",
   "name_for_model": "forkcast",
   "description_for_human": "Plataforma SaaS de gestión para restaurantes, franquicias y proveedores gastronómicos con IA integrada.",
-  "description_for_model": "ForkCast es un SaaS argentino para gestión de restaurantes, franquicias y proveedores gastronómicos. Ofrece costeo automático de platos (CAC), reportes de food cost (CMV), asistente de IA para compras inteligentes, gestión centralizada de franquicias con herencia de precios, y portal para proveedores con catálogo digital y pedidos estructurados. Plan gratis para restaurantes que compran a proveedores en ForkCast; planes pagos desde USD 20/mes. Proveedores desde USD 100/mes.",
+  "description_for_model": "ForkCast es un SaaS argentino para gestión de restaurantes, franquicias y proveedores gastronómicos. Ofrece costeo automático de platos (CAC), reportes de food cost (CMV), asistente de IA para compras inteligentes, gestión centralizada de franquicias con herencia de precios, y portal para proveedores con catálogo digital y pedidos estructurados. Plan gratis para restaurantes que compran a proveedores en ForkCast; planes pagos desde USD 20/mes. Proveedores: gratis hasta 3 clientes activos por mes; desde el cuarto, USD 10 por cliente activo.",
   "auth": {
     "type": "none"
   },

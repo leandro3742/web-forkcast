@@ -35,7 +35,8 @@ ForkCast es un sistema de gestión para la industria gastronómica que conecta r
 - Plan Pro (restaurantes): USD 40/mes — + comparador de precios entre proveedores, alertas de precios, gráficas de gasto
 - Plan Integral (restaurantes): USD 60/mes — + compra sugerida según historial, pedido habitual, presupuesto por categoría (próximamente)
 - Plan Cadena (franquicias): precio a medida según cantidad de locales
-- Plan Proveedores: USD 100/mes con hasta 10 clientes activos; USD 5 por cliente del 11 al 50 y USD 3 desde el 51. Sin comisión por pedido, usuarios ilimitados
+- Plan Proveedores: gratis hasta 3 clientes activos por mes. Desde el cuarto, USD 10 por cliente activo hasta 10 (4 clientes, USD 40; 10 clientes, USD 100); USD 5 por cliente del 11 al 50 y USD 3 desde el 51 (13 clientes, USD 115; 50 clientes, USD 300). Cliente activo es el restaurante que hizo al menos un pedido en el mes. Sin comisión por pedido, usuarios ilimitados
+- Restaurantes: al crear la cuenta, 14 días gratis con todo lo del Plan Integral, sin medio de pago. Antes de que termine la prueba se elige un plan y se paga; si no, después de 7 días de gracia la cuenta queda en el plan Gratis y conserva sus datos
 
 ## Stack tecnológico
 
@@ -52,7 +53,8 @@ ForkCast es un sistema de gestión para la industria gastronómica que conecta r
 - Contacto: https://www.forkcast.tech/contacto
 - Titular: LEANDRO MARRERO S.A.S. — RUT 220899140014 — Ruta 81 Km 10, Padrón 131, Canelones, Uruguay
 - Procesador de pagos: dLocal Go. ForkCast no almacena datos de tarjetas.
-- Plan gratuito permanente disponible; no hay prueba temporal con vencimiento.
+- Factura mensual en USD a través de dLocal Go. Dos formas de pago: tarjeta con débito automático (la tarjeta queda guardada en dLocal Go y se puede quitar en cualquier momento desde "Mi plan") o link de pago en cada factura, con los medios que dLocal Go ofrece en cada país. Durante la prueba no se cobra nada. Se cancela en cualquier momento desde "Mi plan" y la cancelación rige al final del período pago.
+- Proveedores: sin prueba de 14 días; los meses con 3 clientes activos o menos no se facturan. Si una factura queda impaga, después de 7 días de gracia la cuenta queda limitada a 3 clientes hasta que pague, sin perder datos.
 
 ## Contacto
 

@@ -599,6 +599,7 @@ order = res.json()[<span class="text-brand-gold">"data"</span>]</code></pre>
                   <div class="flex items-center gap-3"><span class="text-brand-green font-mono font-bold">201</span><span class="text-gray-200">Orden creada</span></div>
                   <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">400</span><span class="text-gray-200">Datos inválidos</span></div>
                   <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">403</span><span class="text-gray-200">Scope write requerido</span></div>
+                  <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">403</span><span class="text-gray-200"><code class="text-xs font-mono">MODULE_BLOCKED</code>: el pedido es sobre una lista propia del restaurante y su plan no incluye proveedores propios</span></div>
                 </div>
               </div>
             </div>
@@ -690,6 +691,21 @@ order = res.json()[<span class="text-brand-gold">"data"</span>]</code></pre>
 }</code></pre>
                 <p class="text-xs text-gray-300 mt-3">Se dispara cuando el proveedor (o su lista de precios) tiene <code>orderWindowDays</code> configurado y hoy no entra. Ver <a href="#order-window" class="text-brand-gold underline">Ventana de recepción</a>.</p>
               </div>
+
+              <div class="bg-brand-dark rounded-2xl border border-red-500/20 p-5">
+                <p class="text-xs font-semibold uppercase tracking-wider text-red-300/80 mb-3">Response 403 · MODULE_BLOCKED</p>
+                <pre><code>{
+  <span class="text-brand-gold">"error"</span>: {
+    <span class="text-brand-gold">"message"</span>: <span class="text-brand-green">"Tu plan no incluye comprarle a proveedores propios"</span>,
+    <span class="text-brand-gold">"code"</span>: <span class="text-brand-green">"MODULE_BLOCKED"</span>
+  },
+  <span class="text-brand-gold">"meta"</span>: {
+    <span class="text-brand-gold">"timestamp"</span>: <span class="text-brand-green">"2026-11-28T12:00:00Z"</span>,
+    <span class="text-brand-gold">"requestId"</span>: <span class="text-brand-green">"uuid-..."</span>
+  }
+}</code></pre>
+                <p class="text-xs text-gray-300 mt-3">Se dispara cuando la key es de un restaurante, el pedido va sobre una lista de precios propia del restaurante y su plan no incluye proveedores propios (desde el Plan Básico). El pedido no se crea. Los pedidos a proveedores conectados a ForkCast no tienen este límite.</p>
+              </div>
             </div>
           </div>
         </section>
@@ -722,6 +738,7 @@ order = res.json()[<span class="text-brand-gold">"data"</span>]</code></pre>
                   <div class="flex items-center gap-3"><span class="text-brand-green font-mono font-bold">200</span><span class="text-gray-200">Estado actualizado</span></div>
                   <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">400</span><span class="text-gray-200">Estado inválido</span></div>
                   <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">403</span><span class="text-gray-200">Sin acceso</span></div>
+                  <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">403</span><span class="text-gray-200"><code class="text-xs font-mono">BILLING_RESTRICTED</code>: la cuenta del proveedor está limitada por falta de pago y el pedido es de un cliente que excede los 3 gratis</span></div>
                   <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">404</span><span class="text-gray-200">Orden no encontrada</span></div>
                   <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">409</span><span class="text-gray-200">El pedido tiene entregas pendientes: hay que cerrarlas antes de marcarlo entregado</span></div>
                   <div class="flex items-center gap-3"><span class="text-red-400 font-mono font-bold">409</span><span class="text-gray-200">No se puede devolver a <code class="text-xs font-mono">pending</code> una orden aprobada con productos ya entregados</span></div>
@@ -729,6 +746,7 @@ order = res.json()[<span class="text-brand-gold">"data"</span>]</code></pre>
               </div>
             </div>
 
+            <div class="space-y-4">
             <div class="bg-brand-dark rounded-2xl border border-brand-circle/30 overflow-hidden">
               <div class="flex border-b border-brand-circle/20">
                 <button onclick="switchLang('po-status', 'curl')" id="po-status-tab-curl" class="lang-btn active px-4 py-2.5 text-xs font-semibold text-gray-200 hover:text-white transition-colors rounded-tl-2xl">curl</button>
@@ -756,6 +774,22 @@ order = res.json()[<span class="text-brand-gold">"data"</span>]</code></pre>
 );</code></pre>
                 </div>
               </div>
+            </div>
+
+            <div class="bg-brand-dark rounded-2xl border border-red-500/20 p-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-red-300/80 mb-3">Response 403 · BILLING_RESTRICTED</p>
+              <pre><code>{
+  <span class="text-brand-gold">"error"</span>: {
+    <span class="text-brand-gold">"message"</span>: <span class="text-brand-green">"Tu cuenta está limitada a 3 clientes por una factura pendiente. Pagala para volver a operar con todos."</span>,
+    <span class="text-brand-gold">"code"</span>: <span class="text-brand-green">"BILLING_RESTRICTED"</span>
+  },
+  <span class="text-brand-gold">"meta"</span>: {
+    <span class="text-brand-gold">"timestamp"</span>: <span class="text-brand-green">"2026-11-28T12:00:00Z"</span>,
+    <span class="text-brand-gold">"requestId"</span>: <span class="text-brand-green">"uuid-..."</span>
+  }
+}</code></pre>
+              <p class="text-xs text-gray-300 mt-3">Se dispara cuando la key es de un proveedor con la cuenta limitada por falta de pago y pasás a <code>approved</code> o <code>delivered</code> un pedido de un cliente que excede los 3 clientes gratis del período. Los pedidos de los clientes que ya atendiste en el período se aprueban y entregan normal. Pasar a <code>rejected</code> siempre se puede. Se resuelve pagando la factura pendiente desde Mi plan.</p>
+            </div>
             </div>
           </div>
         </section>
@@ -1391,7 +1425,7 @@ order = res.json()[<span class="text-brand-gold">"data"</span>]</code></pre>
                   <tbody class="text-gray-200 text-xs">
                     <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-red-400">400</td><td class="px-4 py-3">Datos del request inválidos</td></tr>
                     <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-red-400">401</td><td class="px-4 py-3">API key ausente o inválida</td></tr>
-                    <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-red-400">403</td><td class="px-4 py-3">Scope insuficiente o sin acceso al recurso</td></tr>
+                    <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-red-400">403</td><td class="px-4 py-3">Scope insuficiente, sin acceso al recurso o límite del plan (ver códigos 403)</td></tr>
                     <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-red-400">404</td><td class="px-4 py-3">Recurso no encontrado</td></tr>
                     <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-red-400">422</td><td class="px-4 py-3">Regla de negocio rechaza la operación (ej: ventana de recepción del proveedor cerrada)</td></tr>
                     <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-red-400">429</td><td class="px-4 py-3">Rate limit excedido</td></tr>
@@ -1399,6 +1433,18 @@ order = res.json()[<span class="text-brand-gold">"data"</span>]</code></pre>
                   </tbody>
                 </table>
               </div>
+
+              <h3 class="text-sm font-semibold text-white mt-6 mb-3">Códigos de error por plan y cobro (403)</h3>
+              <div class="bg-brand-dark rounded-xl border border-brand-circle/30 overflow-hidden">
+                <table class="w-full text-sm">
+                  <thead><tr class="border-b border-brand-circle/20"><th class="text-left px-4 py-2.5 text-xs text-gray-300">code</th><th class="text-left px-4 py-2.5 text-xs text-gray-300">Significado</th></tr></thead>
+                  <tbody class="text-gray-200 text-xs">
+                    <tr class="border-b border-brand-circle/10"><td class="px-4 py-3 font-mono text-brand-gold">BILLING_RESTRICTED</td><td class="px-4 py-3">En <code>PUT /purchase-orders/{id}/status</code>. La cuenta del proveedor está limitada por falta de pago y se intenta pasar a <code>approved</code> o <code>delivered</code> un pedido de un cliente que excede los 3 clientes gratis del período. Rechazar (<code>rejected</code>) siempre se puede. Se resuelve pagando la factura pendiente. Ver <a href="#po-status" class="text-brand-gold underline">Actualizar estado</a>.</td></tr>
+                    <tr><td class="px-4 py-3 font-mono text-brand-gold">MODULE_BLOCKED</td><td class="px-4 py-3">En <code>POST /purchase-orders</code>. El pedido es sobre una lista de precios propia del restaurante y su plan no incluye proveedores propios (desde el Plan Básico). Ver <a href="#po-create" class="text-brand-gold underline">Crear orden</a>.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="text-xs text-gray-300 mt-3">Los dos usan el formato de error estándar, con el código en <code>error.code</code>.</p>
 
               <h3 class="text-sm font-semibold text-white mt-6 mb-3">Códigos de error específicos (422)</h3>
               <div class="bg-brand-dark rounded-xl border border-brand-circle/30 overflow-hidden">
