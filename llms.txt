@@ -1,32 +1,23 @@
 # ForkCast
 
-> Plataforma SaaS de gestión inteligente para restaurantes, franquicias y proveedores gastronómicos en Argentina.
+> ForkCast es una plataforma para la compra de mercadería entre restaurantes y sus proveedores. Los restaurantes, bares y cafeterías hacen los pedidos a todos sus proveedores desde un solo lugar (web o WhatsApp), controlan lo que les entregan, comparan precios y ven el costo por plato con los precios reales de sus compras. Las distribuidoras gastronómicas reciben pedidos ordenados y manejan listas de precios por cliente. Para Argentina, España y el resto de Latinoamérica.
 
-## Qué es ForkCast
+ForkCast no es un ERP, un POS ni un sistema de gestión integral del restaurante: se ocupa de la compra a proveedores, del pedido a la entrega, y del costo que esa compra deja en cada plato. Idea central: el margen se gana en la compra.
 
-ForkCast es un sistema de gestión para la industria gastronómica que conecta restaurantes, franquicias y proveedores en una sola plataforma. Incluye un asistente de inteligencia artificial que optimiza compras, calcula costos y genera listas de compras automáticamente.
+## Para restaurantes, bares y cafeterías
 
-## Para Restaurantes
+- Pedidos a todos los proveedores desde un solo lugar, por web o por WhatsApp.
+- Control de lo entregado: se compara lo pedido con lo que llegó, con fotos de la recepción.
+- Comparación de precios del mismo producto entre proveedores y alertas cuando un proveedor sube un precio.
+- Costo por plato (escandallo) y CMV calculados con los precios reales de las compras, no con una planilla desactualizada.
+- Plan gratis permanente. El restaurante que invita su proveedor entra gratis.
 
-- **Costeo automático por plato (CAC)**: Cargás recetas con ingredientes y el sistema calcula el costo de cada plato cruzando con precios de proveedores. Si un precio cambia, el CAC se recalcula solo.
-- **Reportes CMV y food cost**: Registrás ventas y ves el food cost por plato con semáforo de salud: excelente (<30%), saludable (<35%), alerta (<40%), crítico (>40%).
-- **Asistente IA de compras**: Un agente conversacional que analiza ventas de la semana, cruza con recetas, descuenta inventario y genera la lista de compras exacta. Compara precios entre proveedores y envía pedidos con un click.
-- **Gestión de proveedores**: Listas de precios asignadas, comparación entre proveedores, órdenes de compra con workflow (pendiente → aprobada → entregada).
-- **Inventario**: Control de stock con carga masiva desde Excel y actualización automática con pedidos.
+## Para distribuidoras y proveedores gastronómicos
 
-## Para Franquicias
-
-- **Dashboard Master**: Métricas consolidadas de toda la red de sucursales. Drill-down por franquicia.
-- **Herencia de precios**: El master crea la lista de precios base del proveedor y deriva versiones por sucursal con ajuste porcentual (ej: +5% para zona norte). Sincronización automática.
-- **Asignación de proveedores**: Matriz visual para asignar proveedores a franquicias. Bulk assign para múltiples sucursales.
-- **Control de permisos**: Las franquicias solo ven proveedores y listas aprobados por el master.
-
-## Para Proveedores
-
-- **Catálogo digital**: Carga de productos individual o masiva desde Excel con SKU, marca, categoría, unidad y precio.
-- **Listas de precios**: Múltiples listas por cliente/zona. Actualización de precios con sincronización automática.
-- **Pedidos estructurados**: Recepción de órdenes claras con items, cantidades y precios. Sin WhatsApps ambiguos.
-- **Notificaciones**: Email y notificaciones in-app cuando un restaurante hace un pedido o actualiza estado.
+- Pedidos de los clientes ordenados, por web y WhatsApp, en lugar de mensajes sueltos.
+- Listas de precios por cliente o zona, catálogo digital y stock.
+- Entregas con repartidor y facturación de lo realmente entregado.
+- Sin comisión por pedido y con usuarios ilimitados.
 
 ## Precios
 
@@ -37,12 +28,35 @@ ForkCast es un sistema de gestión para la industria gastronómica que conecta r
 - Plan Cadena (franquicias): precio a medida según cantidad de locales
 - Plan Proveedores: USD 100/mes con hasta 10 clientes activos; USD 5 por cliente del 11 al 50 y USD 3 desde el 51. Sin comisión por pedido, usuarios ilimitados
 
-## Stack tecnológico
+## Páginas principales
 
-- Frontend: React 19, Vite, Zustand, TanStack Query, Tailwind CSS
-- Backend: Node.js, Express, Sequelize, PostgreSQL
-- IA: Vercel AI SDK v6, OpenAI, Anthropic, Google (multi-provider)
-- Arquitectura: Hexagonal (features/domain/infrastructure)
+- [Inicio](https://www.forkcast.tech/): qué es ForkCast y planes
+- [Para proveedores y distribuidoras](https://www.forkcast.tech/proveedores.html)
+- [Guía de gestión de proveedores](https://www.forkcast.tech/guia-gestion-proveedores.html)
+- [Recursos y plantillas](https://www.forkcast.tech/recursos.html)
+- [Blog](https://www.forkcast.tech/blog/): guías prácticas de compras, proveedores y costos gastronómicos. Los datos citados llevan al menos dos fuentes confiables enlazadas al pie de cada nota.
+
+## Guías destacadas (Argentina)
+
+- [Ficha técnica de una receta: qué lleva y ejemplo con costos](https://www.forkcast.tech/blog/ficha-tecnica-receta.html)
+- [Food cost: qué es y diferencia con el CMV](https://www.forkcast.tech/blog/diferencia-food-cost-cmv.html)
+- [Cómo calcular el food cost](https://www.forkcast.tech/blog/como-calcular-food-cost.html)
+- [Menú ejecutivo: cómo calcular costos, precio y porciones](https://www.forkcast.tech/blog/menu-del-dia-costos-restaurante.html)
+- [Pedidos a proveedores por WhatsApp](https://www.forkcast.tech/blog/pedidos-whatsapp-proveedores.html)
+- [Recepción de mercadería en el restaurante](https://www.forkcast.tech/blog/recepcion-mercaderia-restaurante.html)
+- [Comparar precios de insumos](https://www.forkcast.tech/blog/comparar-precios-insumos.html)
+- [Precio por kilo, litro o unidad: cómo comparar insumos](https://www.forkcast.tech/blog/precio-por-unidad-insumos.html)
+- [Listas de precios por cliente (para distribuidoras)](https://www.forkcast.tech/blog/listas-precios-por-cliente.html)
+- [Catálogo digital de proveedores](https://www.forkcast.tech/blog/catalogo-digital-proveedor.html)
+
+## Guías destacadas (España)
+
+- [Cómo elegir proveedores de hostelería y comparar sus tarifas](https://www.forkcast.tech/blog/proveedores-hosteleria-como-elegir.html)
+- [Cómo reducir costes en un restaurante sin perder calidad](https://www.forkcast.tech/blog/reducir-costes-restaurante.html)
+- [Control de albaranes en hostelería](https://www.forkcast.tech/blog/control-albaranes-hosteleria.html)
+- [APPCC y compras en el restaurante](https://www.forkcast.tech/blog/appcc-restaurante-compras.html)
+- [10 errores de gestión en restaurantes y cómo evitarlos](https://www.forkcast.tech/blog/errores-comunes-restaurantes.html)
+- [Compras por volumen en hostelería: cuándo conviene](https://www.forkcast.tech/blog/comprar-volumen-restaurante.html)
 
 ## Legal
 
@@ -57,6 +71,6 @@ ForkCast es un sistema de gestión para la industria gastronómica que conecta r
 ## Contacto
 
 - Web: https://www.forkcast.tech
+- App (registro gratis): https://app.forkcast.tech/register
 - Email: leandro@forkcast.tech
 - WhatsApp: +598 98 361 013
-- País: Argentina
