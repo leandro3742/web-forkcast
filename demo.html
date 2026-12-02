@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedí una demo — ForkCast</title>
+  <meta name="description" content="Agendá una demo de 30 minutos de ForkCast: pedidos a todos tus proveedores por web o WhatsApp, comparación de precios y control de entregas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.forkcast.tech/demo">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.forkcast.tech/demo">
+  <meta property="og:title" content="Pedí una demo — ForkCast">
+  <meta property="og:description" content="Agendá una demo de 30 minutos de ForkCast con datos de tu negocio.">
+  <meta property="og:image" content="https://www.forkcast.tech/forkcast-logo.png">
+  <meta property="og:locale" content="es_AR">
+  <link rel="icon" type="image/png" href="/forkcast-logo.png">
+  <link rel="apple-touch-icon" href="/forkcast-logo.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#2A3C2E',
+              darker: '#1E2E22',
+              green: '#4A8C5C',
+              gold: '#C9A84C',
+              'gold-light': '#D4B85A',
+              light: '#F5F5F0',
+              circle: '#3D5A42',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .circle-deco { position: absolute; border-radius: 50%; background: rgba(74, 140, 92, 0.12); }
+    .field { width: 100%; border: 1px solid #7E9686; border-radius: 0.75rem; padding: 0.7rem 0.9rem; background: #fff; color: #2A3C2E; font-size: 0.95rem; }
+    .field:focus { outline: 2px solid #4A8C5C; outline-offset: 1px; border-color: #4A8C5C; }
+    .field[aria-invalid="true"] { border-color: #B42318; }
+  </style>
+  <!-- Google Analytics 4 (Consent Mode v2: sin cookies hasta que el visitante acepta) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    var fcConsent = null;
+    try { fcConsent = localStorage.getItem('fc_cookie_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      analytics_storage: fcConsent === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-P26D808QF6');
+    // Eventos de conversión: clic en registro, WhatsApp y email
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('app.forkcast.tech/register') !== -1) gtag('event', 'sign_up_click', { link_url: h });
+      else if (h.indexOf('wa.me/') !== -1) gtag('event', 'contact_whatsapp', { link_url: h });
+      else if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { link_url: h });
+    });
+    // Aviso de cookies: se muestra hasta que el visitante elige
+    document.addEventListener('DOMContentLoaded', function () {
+      if (fcConsent === 'granted' || fcConsent === 'denied') return;
+      var bar = document.createElement('div');
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-label', 'Aviso de cookies');
+      bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#2A3C2E;color:#F5F5F0;border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:14px/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between';
+      bar.innerHTML = '<span style="flex:1 1 260px">Usamos cookies para medir cómo se usa el sitio. <a href="/legal/privacidad" style="color:#C9A84C;text-decoration:underline">Más información</a></span>' +
+        '<span style="display:flex;gap:8px"><button type="button" data-fc="denied" style="background:transparent;color:#F5F5F0;border:1px solid #3D5A42;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer">Rechazar</button>' +
+        '<button type="button" data-fc="granted" style="background:#C9A84C;color:#2A3C2E;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer">Aceptar</button></span>';
+      bar.addEventListener('click', function (e) {
+        var v = e.target.getAttribute && e.target.getAttribute('data-fc');
+        if (!v) return;
+        try { localStorage.setItem('fc_cookie_consent', v); } catch (err) {}
+        gtag('consent', 'update', { analytics_storage: v });
+        bar.remove();
+      });
+      document.body.appendChild(bar);
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P26D808QF6"></script>
+</head>
+<body class="font-sans text-brand-dark bg-brand-light antialiased">
+
+  <header class="bg-brand-dark border-b border-brand-circle/30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <a href="/" class="text-xl font-bold text-white flex items-center gap-2">
+        <img src="/forkcast-logo.png" alt="" class="h-8 w-8 rounded">
+        ForkCast
+      </a>
+      <a href="/" class="text-sm font-medium text-gray-300 hover:text-brand-gold transition-colors">Volver al sitio</a>
+    </div>
+  </header>
+
+  <main class="relative bg-brand-dark overflow-hidden">
+    <div class="circle-deco w-72 h-72 -top-20 -right-20 sm:w-96 sm:h-96"></div>
+    <div class="circle-deco w-48 h-48 bottom-10 -left-16 sm:w-64 sm:h-64"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20 grid gap-10 lg:grid-cols-2 lg:gap-16 items-start">
+      <section class="text-white">
+        <h1 class="font-serif text-4xl sm:text-5xl leading-tight">Pedí una demo de ForkCast</h1>
+        <p class="mt-5 text-lg text-gray-300 leading-relaxed">
+          En 30 minutos te mostramos la plataforma con datos de tu negocio. Podés estar operativo el mismo día.
+        </p>
+        <ul class="mt-8 space-y-4 text-gray-200">
+          <li class="flex gap-3">
+            <svg class="w-6 h-6 text-brand-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Pedí a todos tus proveedores desde un solo lugar, por web o WhatsApp.</span>
+          </li>
+          <li class="flex gap-3">
+            <svg class="w-6 h-6 text-brand-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Compará precios entre proveedores antes de comprar.</span>
+          </li>
+          <li class="flex gap-3">
+            <svg class="w-6 h-6 text-brand-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Controlá lo que te entregan contra lo que pediste.</span>
+          </li>
+          <li class="flex gap-3">
+            <svg class="w-6 h-6 text-brand-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span>Para distribuidoras: listas de precios por cliente, stock y reparto.</span>
+          </li>
+        </ul>
+        <p class="mt-8 text-sm text-gray-400">
+          ¿Preferís hablar ya? Escribinos por
+          <a href="https://wa.me/59898361013?text=Hola%2C%20quiero%20agendar%20una%20demo%20de%20ForkCast" target="_blank" rel="noopener" class="text-brand-gold hover:underline">WhatsApp</a>.
+        </p>
+      </section>
+
+      <section class="bg-white rounded-2xl shadow-2xl p-6 sm:p-8">
+        <h2 class="font-serif text-2xl text-brand-dark">Dejanos tus datos</h2>
+        <p class="mt-1 text-sm text-gray-600">Te contactamos en menos de 24 horas hábiles.</p>
+
+        <form id="demo-form" class="mt-6 space-y-4" novalidate>
+          <div>
+            <label for="nombre" class="block text-sm font-medium mb-1">Nombre y apellido</label>
+            <input id="nombre" name="nombre" class="field" autocomplete="name" required maxlength="120">
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="email" class="block text-sm font-medium mb-1">Correo</label>
+              <input id="email" name="email" type="email" class="field" autocomplete="email" required maxlength="160">
+            </div>
+            <div>
+              <label for="telefono" class="block text-sm font-medium mb-1">WhatsApp</label>
+              <input id="telefono" name="telefono" type="tel" class="field" autocomplete="tel" required maxlength="40" placeholder="+54 9 11 …">
+            </div>
+          </div>
+          <div>
+            <label for="negocio" class="block text-sm font-medium mb-1">Nombre del negocio</label>
+            <input id="negocio" name="negocio" class="field" autocomplete="organization" required maxlength="160">
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="tipo" class="block text-sm font-medium mb-1">Tipo de negocio</label>
+              <select id="tipo" name="tipo" class="field" required>
+                <option value="">Elegí una opción</option>
+                <option>Restaurante</option>
+                <option>Cadena o franquicia</option>
+                <option>Proveedor o distribuidora</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div>
+              <label for="ubicacion" class="block text-sm font-medium mb-1">Ciudad y país <span class="text-gray-500 font-normal">(opcional)</span></label>
+              <input id="ubicacion" name="ubicacion" class="field" autocomplete="address-level2" maxlength="120">
+            </div>
+          </div>
+          <div>
+            <label for="mensaje" class="block text-sm font-medium mb-1">¿Qué querés resolver? <span class="text-gray-500 font-normal">(opcional)</span></label>
+            <textarea id="mensaje" name="mensaje" rows="3" class="field" maxlength="2000"></textarea>
+          </div>
+
+          <!-- Trampa para bots: oculto para personas -->
+          <div class="hidden" aria-hidden="true">
+            <label for="empresa_web">No completar</label>
+            <input id="empresa_web" name="empresa_web" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p id="form-error" class="hidden text-sm text-[#B42318]" role="alert"></p>
+
+          <button id="demo-submit" type="submit" class="w-full inline-flex items-center justify-center px-6 py-3.5 bg-brand-gold text-brand-darker font-semibold rounded-xl hover:bg-brand-gold-light transition-colors disabled:opacity-60 disabled:cursor-wait">
+            Pedir demo
+          </button>
+          <p class="text-xs text-gray-500 text-center">
+            Usamos tus datos solo para contactarte. <a href="/legal/privacidad" class="underline hover:text-brand-dark">Privacidad</a>
+          </p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="py-8 bg-brand-darker text-gray-500">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-sm flex flex-col sm:flex-row gap-2 justify-between">
+      <p>&copy; 2026 ForkCast. LEANDRO MARRERO S.A.S. — RUT 220899140014</p>
+      <p class="flex gap-4"><a href="/contacto" class="hover:text-brand-gold">Contacto</a><a href="/legal/terminos" class="hover:text-brand-gold">Términos</a><a href="/legal/privacidad" class="hover:text-brand-gold">Privacidad</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Guarda UTM y gclid de la llegada para saber de qué campaña vino.
+      var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'];
+      var params = new URLSearchParams(location.search);
+      var origen = {};
+      try { origen = JSON.parse(sessionStorage.getItem('fc_origen') || '{}'); } catch (e) {}
+      KEYS.forEach(function (k) { if (params.get(k)) origen[k] = params.get(k); });
+      try { sessionStorage.setItem('fc_origen', JSON.stringify(origen)); } catch (e) {}
+
+      var form = document.getElementById('demo-form');
+      var btn = document.getElementById('demo-submit');
+      var err = document.getElementById('form-error');
+      var REQUIRED = ['nombre', 'email', 'telefono', 'negocio', 'tipo'];
+
+      function showError(msg, campos) {
+        err.textContent = msg;
+        err.classList.remove('hidden');
+        (campos || []).forEach(function (c) {
+          var el = form.elements[c];
+          if (el) el.setAttribute('aria-invalid', 'true');
+        });
+        var first = campos && campos[0] && form.elements[campos[0]];
+        if (first) first.focus();
+      }
+
+      form.addEventListener('input', function (e) { e.target.removeAttribute('aria-invalid'); });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        err.classList.add('hidden');
+        var data = {};
+        new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
+        var faltan = REQUIRED.filter(function (k) { return !data[k]; });
+        if (faltan.length) return showError('Completá los campos marcados.', faltan);
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return showError('Revisá el correo.', ['email']);
+
+        Object.keys(origen).forEach(function (k) { data[k] = origen[k]; });
+        data.pagina = location.pathname;
+
+        btn.disabled = true;
+        btn.textContent = 'Enviando…';
+        fetch('/api/demo', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data)
+        }).then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; });
+        }).then(function (res) {
+          if (!res.ok) throw res.j;
+          var irAGracias = function () { location.href = '/demo/gracias'; };
+          // Conversión para GA4 (se importa en Google Ads). Si gtag no responde, redirige igual.
+          var done = false;
+          var go = function () { if (!done) { done = true; irAGracias(); } };
+          if (typeof gtag === 'function') {
+            gtag('event', 'generate_lead', { form_name: 'demo', business_type: data.tipo, event_callback: go });
+            setTimeout(go, 1200);
+          } else {
+            go();
+          }
+        }).catch(function (j) {
+          btn.disabled = false;
+          btn.textContent = 'Pedir demo';
+          showError((j && j.error) ? j.error + '. Probá de nuevo o escribinos por WhatsApp.' : 'No pudimos enviar el pedido. Probá de nuevo o escribinos por WhatsApp.', j && j.campos);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
