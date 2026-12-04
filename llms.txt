@@ -31,16 +31,17 @@ ForkCast no es un ERP, un POS ni un sistema de gestión integral del restaurante
 ## Páginas principales
 
 - [Inicio](https://www.forkcast.tech/): qué es ForkCast y planes
-- [Para proveedores y distribuidoras](https://www.forkcast.tech/proveedores.html)
-- [Guía de gestión de proveedores](https://www.forkcast.tech/guia-gestion-proveedores.html)
-- [Recursos y plantillas](https://www.forkcast.tech/recursos.html)
+- [Para proveedores y distribuidoras](https://www.forkcast.tech/proveedores)
+- [Guía de gestión de proveedores](https://www.forkcast.tech/guia-gestion-proveedores)
+- [Recursos y plantillas](https://www.forkcast.tech/recursos)
 - [Blog](https://www.forkcast.tech/blog/): guías prácticas de compras, proveedores y costos gastronómicos. Los datos citados llevan al menos dos fuentes confiables enlazadas al pie de cada nota.
 
 ## Guías destacadas (Argentina)
 
 - [Ficha técnica de una receta: qué lleva y ejemplo con costos](https://www.forkcast.tech/blog/ficha-tecnica-receta.html)
 - [Food cost: qué es y diferencia con el CMV](https://www.forkcast.tech/blog/diferencia-food-cost-cmv.html)
-- [Cómo calcular el food cost](https://www.forkcast.tech/blog/como-calcular-food-cost.html)
+- [Planilla de costo por plato](https://www.forkcast.tech/blog/planilla-costo-por-plato.html)
+- [Rentabilidad de un restaurante por plato](https://www.forkcast.tech/blog/calcular-rentabilidad-restaurante.html)
 - [Menú ejecutivo: cómo calcular costos, precio y porciones](https://www.forkcast.tech/blog/menu-del-dia-costos-restaurante.html)
 - [Pedidos a proveedores por WhatsApp](https://www.forkcast.tech/blog/pedidos-whatsapp-proveedores.html)
 - [Recepción de mercadería en el restaurante](https://www.forkcast.tech/blog/recepcion-mercaderia-restaurante.html)
