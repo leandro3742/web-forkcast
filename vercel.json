@@ -65,6 +65,156 @@
       "source": "/guia-gestion-proveedores.html",
       "destination": "/guia-gestion-proveedores",
       "permanent": true
+    },
+    {
+      "source": "/blog/cmv-restaurante-que-es.html",
+      "destination": "/blog/diferencia-food-cost-cmv.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cmv-restaurante-que-es",
+      "destination": "/blog/diferencia-food-cost-cmv.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-calcular-food-cost.html",
+      "destination": "/blog/diferencia-food-cost-cmv.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-calcular-food-cost",
+      "destination": "/blog/diferencia-food-cost-cmv.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/food-cost-ideal-porcentaje.html",
+      "destination": "/blog/diferencia-food-cost-cmv.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/food-cost-ideal-porcentaje",
+      "destination": "/blog/diferencia-food-cost-cmv.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/que-es-cac-gastronomia.html",
+      "destination": "/blog/calcular-precio-plato-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/que-es-cac-gastronomia",
+      "destination": "/blog/calcular-precio-plato-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/costear-recetas-restaurante.html",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/costear-recetas-restaurante",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/costo-porcion-receta.html",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/costo-porcion-receta",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/actualizar-costos-recetas.html",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/actualizar-costos-recetas",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/inflacion-costos-gastronomia.html",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/inflacion-costos-gastronomia",
+      "destination": "/blog/planilla-costo-por-plato.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/receta-estandar-que-es.html",
+      "destination": "/blog/ficha-tecnica-receta.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/receta-estandar-que-es",
+      "destination": "/blog/ficha-tecnica-receta.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/subrecetas-gastronomia.html",
+      "destination": "/blog/ficha-tecnica-receta.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/subrecetas-gastronomia",
+      "destination": "/blog/ficha-tecnica-receta.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/escalar-recetas-restaurante.html",
+      "destination": "/blog/ficha-tecnica-receta.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/escalar-recetas-restaurante",
+      "destination": "/blog/ficha-tecnica-receta.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/margen-ganancia-restaurante.html",
+      "destination": "/blog/calcular-rentabilidad-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/margen-ganancia-restaurante",
+      "destination": "/blog/calcular-rentabilidad-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ingenieria-menu-restaurante.html",
+      "destination": "/blog/calcular-rentabilidad-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ingenieria-menu-restaurante",
+      "destination": "/blog/calcular-rentabilidad-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/costos-fijos-variables-restaurante.html",
+      "destination": "/blog/punto-equilibrio-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/costos-fijos-variables-restaurante",
+      "destination": "/blog/punto-equilibrio-restaurante.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/proveedores-centralizados-franquicia.html",
+      "destination": "/blog/compras-centralizadas-cadena.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/proveedores-centralizados-franquicia",
+      "destination": "/blog/compras-centralizadas-cadena.html",
+      "permanent": true
     }
   ],
   "rewrites": [
