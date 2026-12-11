@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Precio del menú del día: cómo fijarlo sin perder margen</title>
+  <meta name="description" content="Calcula el precio del menú del día con escandallo, merma, coste ponderado y margen objetivo. Método paso a paso con ejemplos en euros y datos del sector.">
+  <meta name="keywords" content="precio menú del día, restaurante, gastronomia, gestion, ForkCast">
+  <meta name="author" content="ForkCast">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.forkcast.tech/blog/precio-menu-del-dia.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.forkcast.tech/blog/precio-menu-del-dia.html">
+  <meta property="og:title" content="Precio del menú del día: cómo fijarlo sin perder margen">
+  <meta property="og:description" content="Calcula el precio del menú del día con escandallo, merma, coste ponderado y margen objetivo. Método paso a paso con ejemplos en euros y datos del sector.">
+  <meta property="og:image" content="https://www.forkcast.tech/forkcast-logo.png">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="ForkCast">
+  <meta property="article:published_time" content="2026-12-11">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Precio del menú del día: cómo fijarlo sin perder margen">
+  <meta name="twitter:description" content="Calcula el precio del menú del día con escandallo, merma, coste ponderado y margen objetivo. Método paso a paso con ejemplos en euros y datos del sector.">
+  <meta name="twitter:image" content="https://www.forkcast.tech/forkcast-logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../forkcast-logo.png">
+  <link rel="apple-touch-icon" href="../forkcast-logo.png">
+
+  <!-- Structured Data — BlogPosting -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Precio del menú del día: cómo fijarlo sin perder margen",
+    "description": "Calcula el precio del menú del día con escandallo, merma, coste ponderado y margen objetivo. Método paso a paso con ejemplos en euros y datos del sector.",
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "author": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.forkcast.tech/forkcast-logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.forkcast.tech/blog/precio-menu-del-dia.html"
+    },
+    "keywords": "precio menú del día",
+    "wordCount": 2586,
+    "articleSection": "Costos"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#2A3C2E',
+              darker: '#1E2E22',
+              green: '#4A8C5C',
+              gold: '#C9A84C',
+              'gold-light': '#D4B85A',
+              light: '#F5F5F0',
+              circle: '#3D5A42',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .article-content h2 { font-size: 1.5rem; font-weight: 700; color: #2A3C2E; margin-top: 2rem; margin-bottom: 0.75rem; line-height: 1.3; }
+    .article-content h3 { font-size: 1.25rem; font-weight: 600; color: #3D5A42; margin-top: 1.5rem; margin-bottom: 0.5rem; line-height: 1.4; }
+    .article-content p { margin-bottom: 1rem; line-height: 1.75; color: #374151; }
+    .article-content ul, .article-content ol { margin-bottom: 1rem; padding-left: 1.5rem; color: #374151; }
+    .article-content ul { list-style-type: disc; }
+    .article-content ol { list-style-type: decimal; }
+    .article-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+    .article-content strong { color: #2A3C2E; }
+    .article-content a { color: #4A8C5C; text-decoration: underline; }
+    .article-content sup a { text-decoration: none; font-weight: 600; }
+    .article-content ol.fuentes { font-size: 0.875rem; }
+
+    .wpp-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 100;
+      width: 60px; height: 60px; border-radius: 50%; background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .wpp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5); }
+  </style>
+  <!-- Google Analytics 4 (Consent Mode v2: sin cookies hasta que el visitante acepta) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    var fcConsent = null;
+    try { fcConsent = localStorage.getItem('fc_cookie_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      analytics_storage: fcConsent === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-P26D808QF6');
+    // Eventos de conversión: clic en registro, WhatsApp y email
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('app.forkcast.tech/register') !== -1) gtag('event', 'sign_up_click', { link_url: h });
+      else if (h.indexOf('wa.me/') !== -1) gtag('event', 'contact_whatsapp', { link_url: h });
+      else if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { link_url: h });
+    });
+    // Aviso de cookies: se muestra hasta que el visitante elige
+    document.addEventListener('DOMContentLoaded', function () {
+      if (fcConsent === 'granted' || fcConsent === 'denied') return;
+      var bar = document.createElement('div');
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-label', 'Aviso de cookies');
+      bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#2A3C2E;color:#F5F5F0;border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:14px/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between';
+      bar.innerHTML = '<span style="flex:1 1 260px">Usamos cookies para medir cómo se usa el sitio. <a href="/legal/privacidad" style="color:#C9A84C;text-decoration:underline">Más información</a></span>' +
+        '<span style="display:flex;gap:8px"><button type="button" data-fc="denied" style="background:transparent;color:#F5F5F0;border:1px solid #3D5A42;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer">Rechazar</button>' +
+        '<button type="button" data-fc="granted" style="background:#C9A84C;color:#2A3C2E;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer">Aceptar</button></span>';
+      bar.addEventListener('click', function (e) {
+        var v = e.target.getAttribute && e.target.getAttribute('data-fc');
+        if (!v) return;
+        try { localStorage.setItem('fc_cookie_consent', v); } catch (err) {}
+        gtag('consent', 'update', { analytics_storage: v });
+        bar.remove();
+      });
+      document.body.appendChild(bar);
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P26D808QF6"></script>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 left-0 right-0 bg-brand-dark/95 backdrop-blur-sm border-b border-brand-circle/30 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="/" class="text-xl font-bold text-white flex items-center gap-2">
+        <img src="../forkcast-logo.png" alt="ForkCast" class="h-8 w-8 rounded">
+        ForkCast
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="bg-brand-gold text-brand-dark px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-300 hover:text-brand-gold" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-brand-circle/30 bg-brand-dark">
+      <div class="px-4 py-4 space-y-3 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="block hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="block hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="block hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="block hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="block hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="block bg-brand-gold text-brand-dark text-center px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="pt-20 bg-brand-light">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <nav class="text-sm text-gray-500" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-brand-green transition-colors">Inicio</a>
+        <span class="mx-2">/</span>
+        <a href="/blog/" class="hover:text-brand-green transition-colors">Blog</a>
+        <span class="mx-2">/</span>
+        <span class="text-brand-dark font-medium">Costos</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Article -->
+  <main class="bg-brand-light pb-20">
+    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <header class="pb-8 border-b border-gray-200 mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wide px-3 py-1 rounded-full text-white" style="background-color: #C9A84C">Costos</span>
+          <span class="text-sm text-gray-400">13 min de lectura</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">Precio del menú del día: cómo fijarlo sin perder margen</h1>
+        <div class="mt-4 flex items-center gap-4 text-sm text-gray-500">
+          <time datetime="2026-12-11">11 de diciembre de 2026</time>
+          <span>|</span>
+          <span>Por ForkCast</span>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <div class="article-content">
+        <p>Para poner el <strong>precio del menú del día</strong> sin perder margen, parte del coste real de cada plato (escandallo con merma). Después calcula un coste medio ponderado según lo que de verdad eligen tus clientes y fija el precio a partir del porcentaje de coste de materia prima que tu negocio puede asumir. Revísalo con los precios de tus últimas compras, no con los de hace seis meses. En esta guía tienes el método paso a paso, con ejemplos en euros que puedes adaptar a tu cocina.</p><h2>Qué ha pasado con el precio del menú del día</h2><p>El precio del menú del día está a la vista de todos. Aparece en la pizarra de la puerta, los clientes de la zona lo comparan y cualquier subida se nota. Por eso es fácil acabar fijándolo según lo que cobra el bar de enfrente, sin mirar el propio escandallo.</p><p>Según la encuesta de Hostelería de España y Edenred, el precio medio del menú del día pasó de 11,7 € en 2016 a 14 € en 2024, un 19,5% más <sup><a href="#fuentes">1</a></sup>. En ese mismo periodo, esa subida quedó por debajo del IPC general (23,4%) y del IPC de alimentos y bebidas (39,2%) <sup><a href="#fuentes">2</a></sup>. Es decir, el precio del menú subió menos que el IPC de alimentos y bebidas. Si tu precio siguió esa tendencia y tus costes de compra subieron más que él, la diferencia ha salido de tu margen.</p><p>En la encuesta de 2024, casi siete de cada diez establecimientos declararon haber subido el precio del menú del día en el último año <sup><a href="#fuentes">3</a></sup>. Si tú no lo has tocado en mucho tiempo, empieza por comprobar cuánto te cuesta hoy servirlo.</p><h2>El escandallo del menú completo, plato a plato</h2><p>Un menú del día no es un solo plato. En esta guía tomamos como ejemplo un menú con primero, segundo, postre, pan y bebida. Cada parte necesita su propio escandallo, y el coste del menú es la suma de todas.</p><p>La clave está en la merma. Cuando compras pescado entero, carne con hueso o verdura sin limpiar, no aprovechas todo lo que pagas. Por eso el coste se calcula sobre el kilo útil:</p><ul><li><strong>Coste por kilo útil</strong> = precio por kilo / (1 − merma).</li><li>Puedes expresar la ración en peso limpio (lo que entra en la receta después de limpiar) o en crudo, pero no mezcles los dos criterios en la misma ficha.</li></ul><p><strong>Ejemplo ilustrativo:</strong> compras merluza entera al Proveedor A a 12,00 €/kg. Al limpiarla pierdes un 40% entre cabeza, espinas y piel. El coste por kilo útil es 12,00 / (1 − 0,40) = 20,00 €/kg. Si la ración es de 150 g de merluza limpia, cuesta 0,150 × 20,00 = 3,00 €. Las patatas de guarnición cuestan 1,20 €/kg y pierdes un 20% al pelarlas. Eso da 1,20 / 0,80 = 1,50 €/kg útil, así que 200 g de patata pelada suponen 0,30 €. Aceite, ajo, perejil y sal suman 0,25 €. El segundo de merluza con patatas cuesta 3,00 + 0,30 + 0,25 = 3,55 €.</p><p>Haz lo mismo con cada opción. Para seguir con el ejemplo, supón que tu menú de esta semana queda así:</p><ul><li><strong>Primeros:</strong> lentejas estofadas 1,10 €, ensalada mixta 1,30 €, crema de calabaza 0,90 €.</li><li><strong>Segundos:</strong> merluza con patatas 3,55 €, pollo asado con patatas 1,85 €, lomo a la plancha con pimientos 2,40 €.</li><li><strong>Postres:</strong> flan casero 0,45 €, fruta de temporada 0,40 €, yogur 0,35 €.</li><li><strong>Pan y bebida:</strong> pan 0,25 €, bebida 0,60 € (media entre agua, vino y refresco).</li></ul><p>Incluye también lo que no se ve en el plato: el aceite de la freidora, el pan que se tira al final del servicio o la ración de prueba del jefe de cocina. Si no lo metes en el escandallo, lo pagas igual en la factura del proveedor.</p><h2>Coste medio ponderado: lo que de verdad comen tus clientes</h2><p>Si ofreces tres primeros y tres segundos, el coste del menú depende de lo que elija cada cliente. La media simple de las opciones da una cifra engañosa, porque no todos los platos se venden igual. Lo correcto es ponderar cada plato según su peso en las ventas.</p><p><strong>Ejemplo ilustrativo:</strong> en una semana vendes 200 menús. De los primeros, el 40% pide lentejas, el 35% ensalada y el 25% crema. De los segundos, el 30% pide merluza, el 45% pollo y el 25% lomo. De los postres, el 50% elige flan, el 30% fruta y el 20% yogur.</p><ul><li>Primero ponderado: 0,40 × 1,10 + 0,35 × 1,30 + 0,25 × 0,90 = 0,44 + 0,455 + 0,225 = 1,12 €.</li><li>Segundo ponderado: 0,30 × 3,55 + 0,45 × 1,85 + 0,25 × 2,40 = 1,065 + 0,8325 + 0,60 = 2,4975 €, que redondeas a 2,50 €.</li><li>Postre ponderado: 0,50 × 0,45 + 0,30 × 0,40 + 0,20 × 0,35 = 0,225 + 0,12 + 0,07 = 0,415 €, que redondeas a 0,42 €.</li><li>Pan y bebida: 0,25 + 0,60 = 0,85 €.</li><li><strong>Coste medio ponderado del menú:</strong> 1,12 + 2,50 + 0,42 + 0,85 = 4,89 €.</li></ul><p>Calcula también el peor caso. Un cliente que pide ensalada, merluza y flan te cuesta 1,30 + 3,55 + 0,45 + 0,85 = 6,15 €. Si un día la merluza triunfa y la pide casi todo el comedor, con el resto de elecciones igual, tu coste se acerca a 1,12 + 3,55 + 0,42 + 0,85 = 5,94 € y no a 4,89 €. Por eso conviene anotar cada día cuánto vendes de cada plato. Basta con una hoja sencilla o con lo que registre tu caja.</p><h2>Del coste al precio: margen objetivo y punto de equilibrio</h2><p>Con el coste ponderado en la mano, el precio depende de una decisión tuya: qué parte del precio quieres que se lleve la materia prima. Ese porcentaje depende de tu alquiler, tu plantilla, cuántos menús vendes y el resto de la carta, así que no hay una cifra que sirva para todos. Lo importante es fijarlo y aplicarlo siempre igual.</p><p><strong>Ejemplo ilustrativo:</strong> decides que la materia prima no debe superar el 35% del precio del menú. El precio mínimo es 4,89 / 0,35 = 13,97 €, que redondeas a 14,00 €. A ese precio, el coste ponderado supone 4,89 / 14,00 = 34,9% y te deja un margen bruto de 14,00 − 4,89 = 9,11 € por menú. Con 200 menús a la semana, son 200 × 9,11 = 1.822,00 € de margen bruto semanal. En el peor caso, con 6,15 € de coste, el porcentaje sube a 6,15 / 14,00 = 43,9% y el margen baja a 7,85 €.</p><p>Con ese margen bruto todavía tienes que pagar todo lo demás, y esos otros costes también suben: en 2024, hasta septiembre, los costes laborales de la hostelería subieron un 12,4% y la electricidad un 10,9% <sup><a href="#fuentes">4</a></sup>. Por eso te conviene calcular cuántos menús necesitas vender para cubrir los costes del servicio de mediodía.</p><p><strong>Ejemplo ilustrativo:</strong> calculas que el servicio de mediodía tiene 1.500,00 € de costes fijos a la semana (la parte de sueldos, energía y alquiler que le asignas). Con un margen bruto de 9,11 € por menú, necesitas 1.500,00 / 9,11 = 164,65. Redondeando, son 165 menús a la semana para cubrirlos (165 × 9,11 = 1.503,15 €). Con 165 menús ya cubres esos costes, y a partir de ahí cada menú adicional te deja beneficio.</p>
+      </div>
+      <!-- Mid CTA -->
+      <aside class="my-10 rounded-2xl border border-brand-gold/40 bg-white p-6 sm:p-8">
+        <p class="text-lg font-bold text-brand-dark">¿Sabes cuánto te cuesta de verdad cada plato?</p>
+        <p class="mt-2 text-sm text-gray-600">ForkCast calcula el coste por plato con los precios reales de tus compras y te avisa cuando un proveedor sube un precio. Crear la cuenta es gratis.</p>
+        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=mid&amp;utm_campaign=precio-menu-del-dia" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-gold text-brand-dark text-sm font-semibold hover:bg-brand-gold-light transition-colors">Empezar gratis</a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-gray-300 text-brand-dark text-sm font-semibold hover:border-brand-gold transition-colors">Escríbenos por WhatsApp</a>
+        </div>
+      </aside>
+      <div class="article-content"><h2>Diseña la oferta para proteger el margen</h2><p>El precio es solo una de las herramientas. Lo que pones en el menú pesa tanto o más, y eso puedes ajustarlo cada semana sin tocar la pizarra.</p><h3>Equilibra platos caros y baratos</h3><p>Si ofreces un segundo caro, como la merluza del ejemplo, acompáñalo de opciones con buen margen que gusten de verdad, como un guiso o un buen pollo asado. Un plato barato que nadie pide no compensa nada. El equilibrio se consigue con platos que se venden.</p><h3>Vigila los ingredientes que más se han disparado</h3><p>Algunos productos básicos pueden cambiar tu escandallo de un mes para otro. Entre 2016 y 2024, el precio del aceite de oliva subió un 107,5%, según el informe de Hostelería de España y Edenred <sup><a href="#fuentes">5</a></sup>. Revisa en qué platos lo usas y en qué cantidad, y mira si alguna preparación admite otra grasa sin perder calidad.</p><h3>Compara proveedores en los productos de más peso</h3><p><strong>Ejemplo ilustrativo:</strong> gastas 20 litros de aceite a la semana. El Proveedor A te cobra la garrafa de 5 litros a 42,00 € (8,40 €/l) y el Proveedor B a 39,50 € (7,90 €/l). La diferencia es de 0,50 €/l. Con 20 litros semanales son 10,00 € a la semana y 520,00 € en 52 semanas. Antes de cambiar, comprueba que la calidad y las condiciones de entrega son equivalentes.</p><h3>Cocina con producto de temporada y aprovechamiento</h3><p>Con el menú del día puedes cambiar platos cada semana. Aprovéchalo para comprar producto de temporada cuando esté a buen precio y para planificar aprovechamientos. El pollo asado de un día puede convertirse en croquetas o en un arroz al día siguiente, siempre con su propio escandallo.</p><h2>Cómo y cuándo subir el precio sin espantar a los clientes</h2><p>Si tus números dicen que el precio actual no cubre costes, retrasar la subida solo agranda el problema. En la encuesta de 2024, casi siete de cada diez establecimientos declararon haber subido el precio del menú del día en el último año <sup><a href="#fuentes">3</a></sup>, así que no serías el único local que lo hace. Una subida pequeña y planificada se explica mejor que un salto grande después de años sin tocar el precio.</p><p><strong>Ejemplo ilustrativo:</strong> subes el menú de 14,00 € a 14,50 €, un 3,6% más. Con el mismo coste ponderado de 4,89 €, el margen bruto pasa de 9,11 € a 9,61 €. Para seguir ganando 1.822,00 € a la semana te bastan 1.822,00 / 9,61 = 189,6, es decir, 190 menús (190 × 9,61 = 1.825,90 €). Podrías vender hasta 10 menús menos a la semana, un 5% menos, y seguir ganando lo mismo.</p><p>Algunos criterios para que la subida se entienda:</p><ul><li><strong>Acompáñala de algo visible:</strong> un postre casero nuevo, pan de mejor calidad o un plato de temporada.</li><li><strong>Ofrece una alternativa más económica:</strong> un medio menú con su propio escandallo y su propio precio.</li><li><strong>Explica el motivo al equipo de sala:</strong> si el camarero sabe por qué ha subido el precio, lo contará con naturalidad.</li><li><strong>Elige el momento:</strong> un cambio de temporada o de carta es buen momento para renovar a la vez precios y platos.</li></ul><h2>Revisa el menú cada semana con precios reales de compra</h2><p>El escandallo que hiciste en enero ya no te sirve en junio si tus proveedores han cambiado precios. Revisa con los albaranes y facturas reales, no con la tarifa que te dieron el primer día.</p><ol><li><strong>Revisa el albarán al recibir la mercancía:</strong> cantidades, pesos y precios unitarios. Un error en el albarán se convierte en un error en tu coste.</li><li><strong>Actualiza el precio de los ingredientes</strong> que más pesan en el menú: proteínas, aceite, lácteos y bebida.</li><li><strong>Recalcula los platos afectados</strong> y el coste ponderado con las ventas de la semana.</li><li><strong>Compara con tu porcentaje objetivo</strong> y decide si cambias el plato, ajustas la ración, cambias de proveedor o revisas el precio.</li></ol><p><strong>Ejemplo ilustrativo:</strong> la merluza pasa de 12,00 €/kg a 13,80 €/kg, un 15% más. El kilo útil queda en 13,80 / 0,60 = 23,00 €, la ración de 150 g en 3,45 € y el plato completo en 3,45 + 0,30 + 0,25 = 4,00 €. El segundo ponderado sube a 0,30 × 4,00 + 0,45 × 1,85 + 0,25 × 2,40 = 1,20 + 0,8325 + 0,60 = 2,6325 €, que redondeas a 2,63 €. El menú pasa a costar 1,12 + 2,63 + 0,42 + 0,85 = 5,02 €. A 14,00 €, la materia prima pasa del 34,9% al 35,9% del precio. Ya estás por encima de tu objetivo, así que toca decidir: sustituir la merluza por otro pescado, servirla solo algunos días o ajustar el precio.</p><p>Esta revisión no tiene por qué llevarte horas. Si tienes las fichas de cada plato ordenadas y los precios de compra al día, son unos minutos a la semana. Así no descubres a final de mes que has trabajado con margen negativo.</p><h2>Preguntas frecuentes sobre el precio del menú del día</h2><h3>¿Qué porcentaje de coste de materia prima debería tener mi menú del día?</h3><p>No hay un número que valga para todos. Depende de tus costes fijos, de cuántos menús vendes y de lo que ganas con la carta y las bebidas que no entran en el menú. Fija tu propio objetivo a partir de tus números, aplícalo siempre igual y comprueba que te permite cubrir el punto de equilibrio del servicio de mediodía.</p><h3>¿Cada cuánto tengo que revisar el precio del menú?</h3><p>El coste conviene revisarlo cada semana, cuando cambias los platos o recibes nuevas tarifas. El precio de la pizarra no hace falta cambiarlo tan a menudo. Basta con decidir de antemano a partir de qué porcentaje de coste vas a revisarlo, para no reaccionar tarde.</p><h3>¿Incluyo pan y bebida o los cobro aparte?</h3><p>Es una decisión comercial, pero las dos opciones tienen que estar en tus números. Si los incluyes, entran en el escandallo, como los 0,85 € del ejemplo. Si los cobras aparte, el menú puede tener un precio más bajo, pero debes indicarlo con claridad para que el cliente no se lleve una sorpresa.</p><h3>¿Me conviene ofrecer medio menú?</h3><p>Puede atraer a clientes que no quieren dos platos, siempre que tenga su propio escandallo. <strong>Ejemplo ilustrativo:</strong> un medio menú con segundo, postre, pan y bebida cuesta 2,50 + 0,42 + 0,85 = 3,77 €. Si lo vendes a 9,50 €, la materia prima supone 3,77 / 9,50 = 39,7% del precio, por encima del 34,9% del menú completo a 14,00 €. Si quieres el mismo porcentaje, tendrás que ajustar el precio o lo que incluye.</p><h2>Cómo te ayuda ForkCast a mantener el margen del menú</h2><p>Todo este método depende de un dato: lo que de verdad pagas por cada ingrediente. Con ForkCast haces los pedidos a todos tus proveedores desde un solo sitio, por web o por WhatsApp, y compruebas que lo que te entregan coincide con lo que pediste. Con esos precios reales de compra ves el coste de cada plato actualizado, sin copiar albaranes a mano en una hoja de cálculo.</p><p>También puedes comparar lo que cobra cada proveedor por un mismo producto y recibir alertas cuando un precio sube. Así, si la merluza o el aceite se encarecen, te enteras esa misma semana. Tienes tiempo de decidir si cambias el plato, el proveedor o el precio del menú antes de que se te coma el margen del mes.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="fuentes">
+<li>Según la encuesta de Hostelería de España y Edenred, el precio medio del menú del día en España pasó de 11,7 € en 2016 a 14 € en 2024, un 19,5% más. Fuentes: <a href="https://www.hosteltur.com/166857_el-menu-del-dia-en-un-restaurante-cuesta-14-euros-en-espana.html" target="_blank" rel="noopener nofollow">Hosteltur</a>, <a href="https://www.hosteleriamadrid.com/blog/el-menu-del-dia-en-espana-2024/" target="_blank" rel="noopener nofollow">Hostelería Madrid</a>.</li>
+<li>Entre 2016 y 2024, la subida del precio medio del menú del día quedó por debajo del IPC general (23,4%) y del IPC de alimentos y bebidas (39,2%). Fuentes: <a href="https://www.hosteltur.com/166857_el-menu-del-dia-en-un-restaurante-cuesta-14-euros-en-espana.html" target="_blank" rel="noopener nofollow">Hosteltur</a>, <a href="https://www.hosteleriamadrid.com/blog/el-menu-del-dia-en-espana-2024/" target="_blank" rel="noopener nofollow">Hostelería Madrid</a>.</li>
+<li>En la encuesta de 2024 de Hostelería de España y Edenred, casi siete de cada diez establecimientos (el 67%) declararon haber subido el precio del menú del día en el último año. Fuentes: <a href="https://www.hosteltur.com/166857_el-menu-del-dia-en-un-restaurante-cuesta-14-euros-en-espana.html" target="_blank" rel="noopener nofollow">Hosteltur</a>, <a href="https://www.eleconomista.es/retail-consumo/noticias/13098071/11/24/sube-el-precio-del-menu-del-dia-en-espana-ya-llega-a-los-14-euros-de-media.html" target="_blank" rel="noopener nofollow">elEconomista</a>.</li>
+<li>En 2024, hasta septiembre, los costes laborales de la hostelería subieron un 12,4% y la electricidad un 10,9%. Fuentes: <a href="https://www.hosteleriamadrid.com/blog/el-menu-del-dia-en-espana-2024/" target="_blank" rel="noopener nofollow">Hostelería Madrid</a>, <a href="https://www.eleconomista.es/retail-consumo/noticias/13098071/11/24/sube-el-precio-del-menu-del-dia-en-espana-ya-llega-a-los-14-euros-de-media.html" target="_blank" rel="noopener nofollow">elEconomista</a>.</li>
+<li>Entre 2016 y 2024, el precio del aceite de oliva subió un 107,5%, según el informe de Hostelería de España y Edenred. Fuentes: <a href="https://www.hosteleriamadrid.com/blog/el-menu-del-dia-en-espana-2024/" target="_blank" rel="noopener nofollow">Hostelería Madrid</a>, <a href="https://www.eleconomista.es/retail-consumo/noticias/13098071/11/24/sube-el-precio-del-menu-del-dia-en-espana-ya-llega-a-los-14-euros-de-media.html" target="_blank" rel="noopener nofollow">elEconomista</a>.</li>
+</ol>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="mt-12 rounded-2xl bg-brand-dark p-8 sm:p-10 text-center">
+        <h2 class="text-2xl font-bold text-white mb-3">Ordena tus compras con ForkCast</h2>
+        <p class="text-gray-300 mb-6 max-w-lg mx-auto">Restaurantes: haz los pedidos a todos tus proveedores desde un solo sitio y compara precios, gratis. Distribuidores: recibe pedidos ordenados por WhatsApp y web.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=precio-menu-del-dia" class="inline-flex items-center justify-center px-8 py-3.5 bg-brand-gold text-brand-dark font-semibold rounded-xl hover:bg-brand-gold-light transition-colors">
+            Empezar gratis
+          </a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-3.5 text-white font-semibold rounded-xl border border-gray-600 hover:border-brand-gold hover:text-brand-gold transition-colors">
+            <svg class="mr-2 w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escríbenos por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Related articles -->
+      
+    <section class="mt-16 pt-12 border-t border-gray-200">
+      <h2 class="text-2xl font-bold text-brand-dark mb-8">Más artículos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <a href="/blog/reducir-costes-restaurante.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #C9A84C">Costos</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Cómo reducir costes en un restaurante sin perder calidad</h3>
+          </div>
+        </a>
+
+        <a href="/blog/coste-por-plato-hosteleria.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #C9A84C">Costos</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Cómo calcular el coste de un plato paso a paso</h3>
+          </div>
+        </a>
+
+        <a href="/blog/alergenos-carta-restaurante.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #E07A5F">Recetas</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Alérgenos en la carta del restaurante: guía para cumplir</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+    </article>
+  </main>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="wpp-float" aria-label="Contactar por WhatsApp">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-brand-darker text-gray-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm">&copy; 2026 ForkCast. Todos los derechos reservados.</p>
+      <div class="flex gap-6 text-sm">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#contacto" class="hover:text-brand-gold transition-colors">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
