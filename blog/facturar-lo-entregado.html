@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facturar lo entregado: cómo resolver los faltantes</title>
+  <meta name="description" content="Por qué aparecen los faltantes, cómo registrarlos en la entrega, qué hacer con el peso variable y un circuito para facturar bien.">
+  <meta name="keywords" content="facturar lo entregado, restaurante, gastronomia, gestion, ForkCast">
+  <meta name="author" content="ForkCast">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.forkcast.tech/blog/facturar-lo-entregado.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.forkcast.tech/blog/facturar-lo-entregado.html">
+  <meta property="og:title" content="Facturar lo entregado: cómo resolver los faltantes">
+  <meta property="og:description" content="Por qué aparecen los faltantes, cómo registrarlos en la entrega, qué hacer con el peso variable y un circuito para facturar bien.">
+  <meta property="og:image" content="https://www.forkcast.tech/forkcast-logo.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ForkCast">
+  <meta property="article:published_time" content="2026-12-12">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Facturar lo entregado: cómo resolver los faltantes">
+  <meta name="twitter:description" content="Por qué aparecen los faltantes, cómo registrarlos en la entrega, qué hacer con el peso variable y un circuito para facturar bien.">
+  <meta name="twitter:image" content="https://www.forkcast.tech/forkcast-logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../forkcast-logo.png">
+  <link rel="apple-touch-icon" href="../forkcast-logo.png">
+
+  <!-- Structured Data — BlogPosting -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Facturar lo entregado: cómo resolver los faltantes",
+    "description": "Por qué aparecen los faltantes, cómo registrarlos en la entrega, qué hacer con el peso variable y un circuito para facturar bien.",
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "author": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.forkcast.tech/forkcast-logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.forkcast.tech/blog/facturar-lo-entregado.html"
+    },
+    "keywords": "facturar lo entregado",
+    "wordCount": 2601,
+    "articleSection": "Proveedores"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#2A3C2E',
+              darker: '#1E2E22',
+              green: '#4A8C5C',
+              gold: '#C9A84C',
+              'gold-light': '#D4B85A',
+              light: '#F5F5F0',
+              circle: '#3D5A42',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .article-content h2 { font-size: 1.5rem; font-weight: 700; color: #2A3C2E; margin-top: 2rem; margin-bottom: 0.75rem; line-height: 1.3; }
+    .article-content h3 { font-size: 1.25rem; font-weight: 600; color: #3D5A42; margin-top: 1.5rem; margin-bottom: 0.5rem; line-height: 1.4; }
+    .article-content p { margin-bottom: 1rem; line-height: 1.75; color: #374151; }
+    .article-content ul, .article-content ol { margin-bottom: 1rem; padding-left: 1.5rem; color: #374151; }
+    .article-content ul { list-style-type: disc; }
+    .article-content ol { list-style-type: decimal; }
+    .article-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+    .article-content strong { color: #2A3C2E; }
+    .article-content a { color: #4A8C5C; text-decoration: underline; }
+    .article-content sup a { text-decoration: none; font-weight: 600; }
+    .article-content ol.fuentes { font-size: 0.875rem; }
+
+    .wpp-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 100;
+      width: 60px; height: 60px; border-radius: 50%; background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .wpp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5); }
+  </style>
+  <!-- Google Analytics 4 (Consent Mode v2: sin cookies hasta que el visitante acepta) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    var fcConsent = null;
+    try { fcConsent = localStorage.getItem('fc_cookie_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      analytics_storage: fcConsent === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-P26D808QF6');
+    // Eventos de conversión: clic en registro, WhatsApp y email
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('app.forkcast.tech/register') !== -1) gtag('event', 'sign_up_click', { link_url: h });
+      else if (h.indexOf('wa.me/') !== -1) gtag('event', 'contact_whatsapp', { link_url: h });
+      else if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { link_url: h });
+    });
+    // Aviso de cookies: se muestra hasta que el visitante elige
+    document.addEventListener('DOMContentLoaded', function () {
+      if (fcConsent === 'granted' || fcConsent === 'denied') return;
+      var bar = document.createElement('div');
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-label', 'Aviso de cookies');
+      bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#2A3C2E;color:#F5F5F0;border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:14px/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between';
+      bar.innerHTML = '<span style="flex:1 1 260px">Usamos cookies para medir cómo se usa el sitio. <a href="/legal/privacidad" style="color:#C9A84C;text-decoration:underline">Más información</a></span>' +
+        '<span style="display:flex;gap:8px"><button type="button" data-fc="denied" style="background:transparent;color:#F5F5F0;border:1px solid #3D5A42;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer">Rechazar</button>' +
+        '<button type="button" data-fc="granted" style="background:#C9A84C;color:#2A3C2E;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer">Aceptar</button></span>';
+      bar.addEventListener('click', function (e) {
+        var v = e.target.getAttribute && e.target.getAttribute('data-fc');
+        if (!v) return;
+        try { localStorage.setItem('fc_cookie_consent', v); } catch (err) {}
+        gtag('consent', 'update', { analytics_storage: v });
+        bar.remove();
+      });
+      document.body.appendChild(bar);
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P26D808QF6"></script>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 left-0 right-0 bg-brand-dark/95 backdrop-blur-sm border-b border-brand-circle/30 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="/" class="text-xl font-bold text-white flex items-center gap-2">
+        <img src="../forkcast-logo.png" alt="ForkCast" class="h-8 w-8 rounded">
+        ForkCast
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="bg-brand-gold text-brand-dark px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-300 hover:text-brand-gold" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-brand-circle/30 bg-brand-dark">
+      <div class="px-4 py-4 space-y-3 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="block hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="block hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="block hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="block hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="block hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="block bg-brand-gold text-brand-dark text-center px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="pt-20 bg-brand-light">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <nav class="text-sm text-gray-500" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-brand-green transition-colors">Inicio</a>
+        <span class="mx-2">/</span>
+        <a href="/blog/" class="hover:text-brand-green transition-colors">Blog</a>
+        <span class="mx-2">/</span>
+        <span class="text-brand-dark font-medium">Proveedores</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Article -->
+  <main class="bg-brand-light pb-20">
+    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <header class="pb-8 border-b border-gray-200 mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wide px-3 py-1 rounded-full text-white" style="background-color: #5B8C8A">Proveedores</span>
+          <span class="text-sm text-gray-400">13 min de lectura</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">Facturar lo entregado: cómo resolver los faltantes</h1>
+        <div class="mt-4 flex items-center gap-4 text-sm text-gray-500">
+          <time datetime="2026-12-12">12 de diciembre de 2026</time>
+          <span>|</span>
+          <span>Por ForkCast</span>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <div class="article-content">
+        <p>Facturar lo entregado significa que la factura que recibe el restaurante refleje exactamente lo que bajó del camión: los kilos que pesó cada pieza, las unidades que llegaron y los productos que faltaron o se rechazaron, no lo que decía el pedido. Parece obvio. Pero en una distribuidora gastronómica el pedido, el remito y la factura pueden armarse en momentos distintos y estar a cargo de personas distintas. Un faltante que no se corrige a tiempo puede terminar en un reclamo, un ajuste posterior y un cliente que empieza a revisar cada factura con desconfianza. En esta nota vas a ver de dónde salen los faltantes, cómo registrarlos en la entrega, qué hacer con los productos de peso variable y con las listas que cambian, y un circuito simple para que la factura salga bien la primera vez.</p><h2>Qué es un faltante y por qué termina en una factura mal hecha</h2><p>Un faltante es cualquier diferencia entre lo que el restaurante pidió y lo que efectivamente recibió y aceptó. Puede ser un producto que no llegó, una cantidad menor a la pedida, una pieza que pesó menos o mercadería que el cliente rechazó en la puerta porque no estaba en condiciones. Para la cocina el resultado es el mismo en todos los casos: tiene menos insumo del que esperaba y tiene que sacar el servicio con lo que hay.</p><p>El problema aparece cuando la factura se hace a partir del pedido y no de la entrega. Es muy tentador hacerlo así, porque el pedido ya está cargado con precios y cantidades y facturar desde ahí es rápido. Pero el pedido es lo que el cliente quería comprar; la entrega es lo que pasó de verdad. Si en el medio hubo un cambio y nadie lo registró, la factura queda inflada.</p><p>Para el restaurante, una factura inflada es un sobrecosto directo y un dolor de cabeza administrativo: alguien tiene que detectar la diferencia, reclamar, esperar el ajuste y conciliar después. Para la distribuidora es todavía peor, porque cada reclamo le consume tiempo a administración, demora la cobranza y desgasta una relación comercial que costó construir.</p><h2>Dónde se generan los faltantes en una distribuidora</h2><p>Los faltantes pueden venir de distintos errores. Aparecen en distintos puntos del circuito, y conviene conocerlos para saber dónde poner el control:</p><ul><li><strong>Quiebre de stock:</strong> se tomó el pedido sin confirmar disponibilidad y a la hora de preparar no alcanzaba.</li><li><strong>Error de preparación:</strong> se armó el bulto con menos unidades, con otra presentación o se olvidó un producto.</li><li><strong>Peso variable:</strong> se pidieron 10 kg de un corte y la pieza pesó 9,4 kg.</li><li><strong>Daño en el traslado:</strong> cajas aplastadas, cadena de frío cortada o producto que llegó en mal estado.</li><li><strong>Rechazo en la recepción:</strong> el restaurante no acepta un producto por calidad, por vencimiento o porque no es lo que pidió.</li><li><strong>Sustitución no avisada:</strong> se mandó otra marca u otra presentación sin consultar y el cliente la devuelve.</li></ul><p>Parte de la mercadería se pierde en el camino y directamente deja de existir para la venta. En Argentina, 16 millones de toneladas de alimentos van a la basura cada año <sup><a href="#fuentes">1</a></sup>. No todo eso pasa por la distribución, pero da una idea de algo muy concreto: la mercadería que se rompe, se vence o se daña en el traslado existe, y tiene que quedar registrada en algún lado en vez de esconderse en una factura.</p><h2>Pedido, remito y factura: tres documentos que tienen que contar lo mismo</h2><p>En una distribuidora ordenada, cada entrega pasa por tres momentos y cada uno tiene su documento:</p><ol><li><strong>El pedido:</strong> lo que el cliente solicita, con cantidades y precios de la lista vigente.</li><li><strong>El remito:</strong> lo que sale del depósito y llega al cliente. Es el papel que acompaña la mercadería y el que el restaurante firma al recibir.</li><li><strong>La factura:</strong> lo que se cobra.</li></ol><p>La regla práctica es simple: la factura se arma desde el remito conformado, no desde el pedido. Si en la puerta del restaurante quedó registrado que faltaron 6 kg de papa, la factura no puede incluir esos 6 kg. Si se rechazó una caja de crema por vencimiento corto, esa caja no se factura.</p><p>Lo que puede romper esta regla es que las tareas estén repartidas. Si quien toma el pedido no es quien prepara, quien prepara no es quien reparte y quien factura no ve el remito firmado hasta días después, la información se puede perder en el camino. En cada uno de esos pasos se puede perder información. Por eso la clave no es controlar más, sino que el dato de lo entregado vuelva a administración el mismo día y en un formato que no haya que interpretar.</p><h3>Qué tiene que tener un remito útil para facturar</h3><ul><li>Cantidad pedida y cantidad entregada en columnas separadas.</li><li>Peso real en los productos que se venden por kilo.</li><li>Un espacio claro para anotar rechazos y el motivo.</li><li>Firma o confirmación de quien recibió, con aclaración y hora.</li></ul><h2>Productos de peso variable: facturar el kilo que realmente pesó</h2><p>Los productos que se piden por kilo pueden entregarse en piezas que no pesan exactamente lo pedido. Si se factura el peso pedido y no el real, la diferencia se acumula pedido tras pedido, a veces a favor de la distribuidora y a veces en contra.</p><p>Ejemplo ilustrativo: un restaurante pide 20 kg de cuadril a $12.000 el kilo, 10 kg de lomo a $18.000 el kilo y 30 kg de papa a $900 el kilo. El pedido suma $240.000 + $180.000 + $27.000 = $447.000. En la entrega, las piezas de cuadril pesan 18,6 kg, el lomo llega completo con 10 kg y de papa hay solo 24 kg porque en el depósito faltaron 6 kg. Lo entregado vale: cuadril 18,6 × $12.000 = $223.200; lomo 10 × $18.000 = $180.000; papa 24 × $900 = $21.600. Total entregado: $424.800. Si se factura desde el pedido, el restaurante recibe una factura $22.200 más alta que lo que realmente recibió.</p><p>En una sola entrega puede parecer poco. Pero si el mismo desfase se repite dos o tres veces por semana con el mismo cliente, el restaurante lo va a ver al cerrar el mes, y la conversación ya no va a ser sobre 1,4 kg de cuadril sino sobre si puede confiar en tus facturas.</p><h3>Por qué al restaurante le importa tanto el peso real</h3><p>Si la cocina calcula el costo de cada plato con el precio por kilo útil y no con el kilo en crudo, el peso real se vuelve clave. Por eso cualquier diferencia de peso se agranda cuando se aplica la merma de limpieza.</p><p>Ejemplo ilustrativo: el lomo se compra en crudo a $18.000 el kilo y, al limpiarlo, la cocina pierde el 20 % del peso. El costo por kilo útil es $18.000 / (1 - 0,20) = $22.500. Ahora supongamos que se facturaron 10 kg en crudo ($180.000) pero llegaron 9,5 kg en crudo. Después de limpiar quedan 9,5 × 0,80 = 7,6 kg limpios. El costo real por kilo útil pasa a ser $180.000 / 7,6 = $23.684 (redondeado). La cocina paga $1.184 más por cada kilo de lomo limpio que sirve, y ese desvío se traslada al costo de todos los platos que llevan lomo.</p><p>Cuando una distribuidora factura el peso real, le ahorra ese problema al cliente y le da un número confiable para costear. En la práctica, eso pesa tanto como un buen precio.</p>
+      </div>
+      <!-- Mid CTA -->
+      <aside class="my-10 rounded-2xl border border-brand-gold/40 bg-white p-6 sm:p-8">
+        <p class="text-lg font-bold text-brand-dark">Recibí los pedidos de tus clientes ordenados</p>
+        <p class="mt-2 text-sm text-gray-600">Con ForkCast tus clientes te piden por WhatsApp o web con su lista de precios, y vos ves pedidos, stock y entregas en un solo lugar.</p>
+        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=mid&amp;utm_campaign=facturar-lo-entregado" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-gold text-brand-dark text-sm font-semibold hover:bg-brand-gold-light transition-colors">Empezar gratis</a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-gray-300 text-brand-dark text-sm font-semibold hover:border-brand-gold transition-colors">Escribinos por WhatsApp</a>
+        </div>
+      </aside>
+      <div class="article-content"><h2>Cómo registrar la entrega en la puerta del restaurante</h2><p>La entrega es el único momento en el que las dos partes están frente a la misma mercadería. Lo que no se registra ahí, después es palabra contra palabra. Algunas prácticas que ordenan ese momento:</p><ul><li><strong>Control conjunto:</strong> quien reparte y quien recibe revisan bulto por bulto contra el remito antes de firmar. Lleva unos minutos más y evita discusiones posteriores.</li><li><strong>Anotar en el momento:</strong> si falta algo o se rechaza un producto, se corrige en el remito ahí mismo, con la cantidad y el motivo. Nada de «después lo arreglamos».</li><li><strong>Peso a la vista en productos por kilo:</strong> si el cliente pesa la mercadería al recibirla, conviene que el peso del remito sea el mismo que vio el cliente, o que la diferencia quede anotada.</li><li><strong>Foto del remito firmado:</strong> quien reparte le saca una foto y la manda a administración apenas termina la entrega. Así el remito conformado llega el mismo día y no cuando vuelve el camión.</li><li><strong>Motivos estandarizados:</strong> usar siempre las mismas categorías (sin stock, error de preparación, dañado, rechazado por calidad, sustitución no aceptada) permite ver después qué tipo de faltante se repite más.</li></ul><p>Del lado del restaurante, a la persona encargada de recepción le pasa lo mismo: si firma sin controlar, después no tiene cómo reclamar. El control conjunto les sirve a las dos partes.</p><h2>Listas de precios que cambian: qué precio va en la factura</h2><p>Si las listas de precios se actualizan entre el día del pedido y el de la entrega, hay que definir qué precio se factura. Si eso no está definido de antemano, la factura se convierte en otra fuente de diferencias, aunque las cantidades estén perfectas.</p><p>Ejemplo ilustrativo: el lunes un restaurante pide cuadril a $12.000 el kilo. El martes la distribuidora actualiza la lista y el cuadril pasa a $12.600. El miércoles se entregan 18,6 kg. Con el precio del pedido, la línea vale 18,6 × $12.000 = $223.200. Con el precio del día de entrega, vale 18,6 × $12.600 = $234.360. Solo en ese producto, la diferencia es de $11.160.</p><p>No hay una única respuesta correcta. Lo que importa es que el criterio esté acordado y se cumpla siempre. Algunas opciones:</p><ul><li><strong>Precio del pedido confirmado:</strong> el más claro para el cliente. Si el pedido se confirmó con un precio, se respeta aunque la lista cambie antes de la entrega.</li><li><strong>Precio del día de entrega con aviso:</strong> si cambia el precio, se avisa antes de despachar y el cliente decide si sigue adelante.</li><li><strong>Vigencia explícita:</strong> la lista que se le manda al cliente dice desde qué fecha y hasta cuándo vale.</li></ul><p>Lo que no funciona es la ambigüedad: facturar a veces con un precio y a veces con otro según quién arme la factura. Para el restaurante, eso es lo mismo que un faltante mal facturado.</p><h2>Lo que te cuesta facturar lo pedido y no lo entregado</h2><p>Facturar desde el pedido parece ahorrar trabajo, pero ese trabajo vuelve multiplicado más adelante. Cada factura que no coincide con la entrega arrastra una cadena de tareas: el cliente la revisa y reclama, administración busca el remito, lo compara, le consulta a depósito o a reparto, arma el ajuste y lo manda. Mientras tanto, esa factura queda frenada y no se cobra.</p><p>Ejemplo ilustrativo: una distribuidora recibe 8 reclamos por semana por diferencias entre factura y entrega. Si cada reclamo le lleva a administración 30 minutos entre buscar el remito, consultar y hacer el ajuste, son 8 × 30 = 240 minutos, es decir 4 horas por semana. En un mes de 4 semanas son 16 horas dedicadas solo a corregir facturas que podrían haber salido bien de entrada.</p><p>A eso se suman costos menos visibles:</p><ul><li><strong>Cobranza demorada:</strong> un cliente con una factura en discusión puede frenar el pago completo, no solo la parte observada.</li><li><strong>Pérdida de confianza: después de varias diferencias, el restaurante puede empezar a controlar todo con lupa, comparar más y quedar más abierto a probar con otro proveedor.</li><li><strong>Stock distorsionado:</strong> si se factura algo que no salió del depósito, el stock queda mal y el próximo pedido se toma sobre números que no son reales.</li></ul><p>Facturar lo entregado no es solo una cuestión de prolijidad: es la forma de cobrar más rápido y de que el cliente deje de auditarte.</p><h2>Un circuito simple para que la factura salga bien la primera vez</h2><p>No hace falta un proceso complicado. Hace falta que cada paso deje un registro y que la factura se arme al final, con la información completa:</p><ol><li><strong>Confirmar disponibilidad al tomar el pedido.</strong> Si no hay stock de algo, se le avisa al cliente en ese momento y se le ofrece una alternativa. Un faltante avisado antes es una decisión del cliente; uno que aparece en la puerta es un problema.</li><li><strong>Preparar con el pedido a la vista y registrar lo preparado.</strong> Si se arma menos de lo pedido, se anota en el remito antes de que salga el camión. En los productos por kilo se anota el peso real de cada pieza.</li><li><strong>Controlar en la entrega.</strong> Revisión conjunta, correcciones en el remito, motivo de cada diferencia y confirmación de quien recibe.</li><li><strong>Devolver el remito conformado a administración el mismo día.</strong> Foto, mensaje o carga directa: lo importante es que no dependa de que alguien se acuerde.</li><li><strong>Facturar desde el remito conformado.</strong> Cantidades entregadas, peso real y precio según el criterio acordado.</li><li><strong>Revisar los motivos una vez por semana.</strong> Si la mayoría de los faltantes son por quiebre de stock, el problema está en compras. Si son errores de preparación, está en el depósito. Si son rechazos por calidad, hay que mirar el origen de la mercadería o el traslado.</li></ol><h2>Preguntas frecuentes</h2><h3>¿Qué hago si el restaurante firmó el remito sin controlar y después reclama un faltante?</h3><p>Revisá lo que registró tu equipo al preparar y al entregar: el remito, las fotos y cualquier anotación. Si hay registro de que la mercadería salió completa, compartilo con el cliente. Si no lo hay, conviene resolver el reclamo y aprovechar el caso para reforzar el control conjunto en las próximas entregas. Discutir sin datos desgasta más que el monto en juego.</p><h3>¿Conviene mandar un producto sustituto cuando falta el que pidieron?</h3><p>Solo si el cliente lo aceptó antes del despacho. Una sustitución no consultada, aunque sea de igual o mejor calidad, puede no servirle a la cocina por receta, por presentación o por precio. Si la acepta, se factura el producto que realmente se entregó, con su precio, y no el que figuraba en el pedido.</p><h3>¿Cómo manejo la diferencia cuando la pieza pesa más de lo pedido?</h3><p>Con el mismo criterio que cuando pesa menos: se factura el peso real. Lo recomendable es acordar con cada cliente un margen aceptable (por ejemplo, que una pieza pedida de 10 kg pueda llegar con entre 9,5 y 10,5 kg) y consultarle si la diferencia se pasa de ese margen. Así el restaurante no se lleva sorpresas en la factura.</p><h3>¿Es mejor facturar cada entrega o hacer una factura semanal?</h3><p>Depende del acuerdo con cada cliente, pero en los dos casos la base tiene que ser la misma: los remitos conformados. Si se factura por semana, la factura tiene que poder abrirse entrega por entrega para que el restaurante la concilie contra lo que recibió cada día.</p><h2>Cómo te ayuda ForkCast a facturar lo entregado</h2><p>En ForkCast, las distribuidoras reciben los pedidos de sus clientes ordenados, por WhatsApp o por web, y manejan desde el mismo lugar las listas de precios por cliente. Eso permite aplicar siempre el precio que le corresponde a cada restaurante, en vez de reconstruirlo después. En la entrega, quien reparte registra lo que efectivamente llegó, lo que faltó y lo que se rechazó, y la factura se arma con lo realmente entregado.</p><p>Del otro lado, los restaurantes usan ForkCast para comprarles a todos sus proveedores desde un solo lugar y controlar lo que reciben en cada entrega. Como el costo por plato y el CMV se calculan con los precios reales de sus compras, una factura que coincide con la entrega les da números confiables. Cuando las dos partes miran el mismo registro, los faltantes dejan de ser una discusión y pasan a ser un dato más.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="fuentes">
+<li>En Argentina, 16 millones de toneladas de alimentos se desechan cada año. Fuentes: <a href="https://www.lacapital.com.ar/informacion-gral/argentina-desperdicia-un-promedio-38-kilos-alimentos-habitante-n1409558.html" target="_blank" rel="noopener nofollow">La Capital</a>, <a href="https://www.cronista.com/negocios/se-desperdicia-el-13-de-la-produccion-de-alimentos-igual-a-un-plato-por-habitante" target="_blank" rel="noopener nofollow">El Cronista</a>.</li>
+</ol>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="mt-12 rounded-2xl bg-brand-dark p-8 sm:p-10 text-center">
+        <h2 class="text-2xl font-bold text-white mb-3">Ordená tus compras con ForkCast</h2>
+        <p class="text-gray-300 mb-6 max-w-lg mx-auto">Restaurantes: pedile a todos tus proveedores desde un solo lugar y compará precios, gratis. Distribuidoras: recibí pedidos ordenados por WhatsApp y web.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=facturar-lo-entregado" class="inline-flex items-center justify-center px-8 py-3.5 bg-brand-gold text-brand-dark font-semibold rounded-xl hover:bg-brand-gold-light transition-colors">
+            Empezar gratis
+          </a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-3.5 text-white font-semibold rounded-xl border border-gray-600 hover:border-brand-gold hover:text-brand-gold transition-colors">
+            <svg class="mr-2 w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribinos por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Related articles -->
+      
+    <section class="mt-16 pt-12 border-t border-gray-200">
+      <h2 class="text-2xl font-bold text-brand-dark mb-8">Más artículos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <a href="/guia-gestion-proveedores" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #2A3C2E">Guía</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Guía de gestión de proveedores para restaurantes</h3>
+          </div>
+        </a>
+
+        <a href="/blog/listas-precios-por-cliente.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Listas de precios por cliente: cómo manejarlas bien</h3>
+          </div>
+        </a>
+
+        <a href="/blog/proveedores-gastronomicos-buenos-aires.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Proveedores gastronómicos en Buenos Aires: cómo encontrarlos y elegirlos</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+    </article>
+  </main>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="wpp-float" aria-label="Contactar por WhatsApp">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-brand-darker text-gray-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm">&copy; 2026 ForkCast. Todos los derechos reservados.</p>
+      <div class="flex gap-6 text-sm">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#contacto" class="hover:text-brand-gold transition-colors">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
