@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock en una distribuidora: cómo no vender lo que no tenés</title>
+  <meta name="description" content="Cómo separar stock físico, comprometido y disponible, manejar pesables y vencimientos y evitar faltantes en los pedidos de tu distribuidora.">
+  <meta name="keywords" content="stock distribuidora, restaurante, gastronomia, gestion, ForkCast">
+  <meta name="author" content="ForkCast">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.forkcast.tech/blog/stock-distribuidora-pedidos.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.forkcast.tech/blog/stock-distribuidora-pedidos.html">
+  <meta property="og:title" content="Stock en una distribuidora: cómo no vender lo que no tenés">
+  <meta property="og:description" content="Cómo separar stock físico, comprometido y disponible, manejar pesables y vencimientos y evitar faltantes en los pedidos de tu distribuidora.">
+  <meta property="og:image" content="https://www.forkcast.tech/forkcast-logo.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ForkCast">
+  <meta property="article:published_time" content="2026-12-18">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stock en una distribuidora: cómo no vender lo que no tenés">
+  <meta name="twitter:description" content="Cómo separar stock físico, comprometido y disponible, manejar pesables y vencimientos y evitar faltantes en los pedidos de tu distribuidora.">
+  <meta name="twitter:image" content="https://www.forkcast.tech/forkcast-logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../forkcast-logo.png">
+  <link rel="apple-touch-icon" href="../forkcast-logo.png">
+
+  <!-- Structured Data — BlogPosting -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Stock en una distribuidora: cómo no vender lo que no tenés",
+    "description": "Cómo separar stock físico, comprometido y disponible, manejar pesables y vencimientos y evitar faltantes en los pedidos de tu distribuidora.",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "author": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.forkcast.tech/forkcast-logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.forkcast.tech/blog/stock-distribuidora-pedidos.html"
+    },
+    "keywords": "stock distribuidora",
+    "wordCount": 2480,
+    "articleSection": "Proveedores"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#2A3C2E',
+              darker: '#1E2E22',
+              green: '#4A8C5C',
+              gold: '#C9A84C',
+              'gold-light': '#D4B85A',
+              light: '#F5F5F0',
+              circle: '#3D5A42',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .article-content h2 { font-size: 1.5rem; font-weight: 700; color: #2A3C2E; margin-top: 2rem; margin-bottom: 0.75rem; line-height: 1.3; }
+    .article-content h3 { font-size: 1.25rem; font-weight: 600; color: #3D5A42; margin-top: 1.5rem; margin-bottom: 0.5rem; line-height: 1.4; }
+    .article-content p { margin-bottom: 1rem; line-height: 1.75; color: #374151; }
+    .article-content ul, .article-content ol { margin-bottom: 1rem; padding-left: 1.5rem; color: #374151; }
+    .article-content ul { list-style-type: disc; }
+    .article-content ol { list-style-type: decimal; }
+    .article-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+    .article-content strong { color: #2A3C2E; }
+    .article-content a { color: #4A8C5C; text-decoration: underline; }
+    .article-content sup a { text-decoration: none; font-weight: 600; }
+    .article-content ol.fuentes { font-size: 0.875rem; }
+
+    .wpp-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 100;
+      width: 60px; height: 60px; border-radius: 50%; background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .wpp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5); }
+  </style>
+  <!-- Google Analytics 4 (Consent Mode v2: sin cookies hasta que el visitante acepta) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    var fcConsent = null;
+    try { fcConsent = localStorage.getItem('fc_cookie_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      analytics_storage: fcConsent === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-P26D808QF6');
+    // Eventos de conversión: clic en registro, WhatsApp y email
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('app.forkcast.tech/register') !== -1) gtag('event', 'sign_up_click', { link_url: h });
+      else if (h.indexOf('wa.me/') !== -1) gtag('event', 'contact_whatsapp', { link_url: h });
+      else if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { link_url: h });
+    });
+    // Aviso de cookies: se muestra hasta que el visitante elige
+    document.addEventListener('DOMContentLoaded', function () {
+      if (fcConsent === 'granted' || fcConsent === 'denied') return;
+      var bar = document.createElement('div');
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-label', 'Aviso de cookies');
+      bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#2A3C2E;color:#F5F5F0;border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:14px/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between';
+      bar.innerHTML = '<span style="flex:1 1 260px">Usamos cookies para medir cómo se usa el sitio. <a href="/legal/privacidad" style="color:#C9A84C;text-decoration:underline">Más información</a></span>' +
+        '<span style="display:flex;gap:8px"><button type="button" data-fc="denied" style="background:transparent;color:#F5F5F0;border:1px solid #3D5A42;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer">Rechazar</button>' +
+        '<button type="button" data-fc="granted" style="background:#C9A84C;color:#2A3C2E;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer">Aceptar</button></span>';
+      bar.addEventListener('click', function (e) {
+        var v = e.target.getAttribute && e.target.getAttribute('data-fc');
+        if (!v) return;
+        try { localStorage.setItem('fc_cookie_consent', v); } catch (err) {}
+        gtag('consent', 'update', { analytics_storage: v });
+        bar.remove();
+      });
+      document.body.appendChild(bar);
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P26D808QF6"></script>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 left-0 right-0 bg-brand-dark/95 backdrop-blur-sm border-b border-brand-circle/30 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="/" class="text-xl font-bold text-white flex items-center gap-2">
+        <img src="../forkcast-logo.png" alt="ForkCast" class="h-8 w-8 rounded">
+        ForkCast
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="bg-brand-gold text-brand-dark px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-300 hover:text-brand-gold" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-brand-circle/30 bg-brand-dark">
+      <div class="px-4 py-4 space-y-3 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="block hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="block hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="block hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="block hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="block hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="block bg-brand-gold text-brand-dark text-center px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="pt-20 bg-brand-light">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <nav class="text-sm text-gray-500" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-brand-green transition-colors">Inicio</a>
+        <span class="mx-2">/</span>
+        <a href="/blog/" class="hover:text-brand-green transition-colors">Blog</a>
+        <span class="mx-2">/</span>
+        <span class="text-brand-dark font-medium">Proveedores</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Article -->
+  <main class="bg-brand-light pb-20">
+    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <header class="pb-8 border-b border-gray-200 mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wide px-3 py-1 rounded-full text-white" style="background-color: #5B8C8A">Proveedores</span>
+          <span class="text-sm text-gray-400">13 min de lectura</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">Stock en una distribuidora: cómo no vender lo que no tenés</h1>
+        <div class="mt-4 flex items-center gap-4 text-sm text-gray-500">
+          <time datetime="2026-12-18">18 de diciembre de 2026</time>
+          <span>|</span>
+          <span>Por ForkCast</span>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <div class="article-content">
+        <p>Para no vender lo que no tenés, el stock de una distribuidora tiene que mirarse en tres números y no en uno: lo que hay físicamente en el depósito, lo que ya está comprometido en pedidos confirmados y lo que queda realmente disponible para vender. Si el equipo de ventas toma pedidos mirando solo el stock físico, tarde o temprano promete mercadería que ya es de otro cliente. En esta nota vas a encontrar cómo ordenar el control de stock en una distribuidora gastronómica: el circuito del pedido, cómo tratar los productos pesables, los vencimientos, los conteos y qué hacer cuando, a pesar de todo, falta algo.</p><h2>Por qué una distribuidora termina vendiendo lo que no tiene</h2><p>El faltante puede venir de más de una causa a la vez. Puede ser una cadena de pequeños desajustes que se van sumando hasta que el armado del pedido no cierra y alguien tiene que llamar al restaurante para avisar que no llegan las cajas que pidió.</p><p>Las causas que más conviene revisar en tu operación son estas:</p><ul><li><strong>Pedidos que entran por varios canales.</strong> Un pedido llega por WhatsApp a ventas, otro por teléfono a la oficina y otro lo anota quien reparte en la calle. Si cada canal descuenta stock en un lugar distinto, o no descuenta, nadie tiene la foto completa.</li><li><strong>El sistema descuenta tarde.</strong> Si el stock baja recién cuando se factura o cuando sale el camión, entre la toma del pedido y el despacho la mercadería figura como libre aunque ya esté vendida.</li><li><strong>Diferencias entre lo que se recibe y lo que se carga.</strong> Ejemplo ilustrativo: el remito del proveedor dice 50 cajas, llegaron 48 y se cargaron 50. Desde ese momento el sistema muestra dos cajas fantasma.</li><li><strong>Mermas y roturas sin registrar.</strong> Una bolsa rota, un producto vencido que se descarta, una pieza de carne que se recorta: si no se da de baja, el stock teórico se aleja del real.</li><li><strong>Unidades mezcladas.</strong> Se compra por caja, se vende por unidad o por kilo y se cuenta como sale. Una caja de 12 unidades cargada como 1 unidad, o al revés, desordena todo.</li></ul><p>Ninguna de estas causas se resuelve con una planilla más prolija si el circuito sigue igual. Lo que resuelve es definir quién toca el stock, en qué momento y con qué documento.</p><h2>Stock físico, comprometido y disponible: los tres números que importan</h2><p>El primer cambio es dejar de hablar de “el stock” como si fuera un solo número. Para vender sin prometer de más necesitás separar:</p><ul><li><strong>Stock físico:</strong> lo que está en el depósito, en la cámara o en el camión que todavía no salió.</li><li><strong>Stock comprometido:</strong> lo que ya está asignado a pedidos confirmados que todavía no se despacharon.</li><li><strong>Stock disponible:</strong> físico menos comprometido menos el mínimo de seguridad que decidas reservar.</li></ul><p>El mínimo de seguridad lo definís vos: no hay una cifra fija. Sirve para absorber diferencias de conteo, roturas de último momento o el pedido urgente de un cliente grande que no querés perder. Conviene definirlo por producto: no es lo mismo un insumo seco que rota lento que un lácteo que entra y sale todos los días.</p><p><em>Ejemplo ilustrativo:</em> tenés 180 kg de queso cremoso en la cámara. Hay pedidos confirmados sin despachar por 140 kg y definiste un mínimo de seguridad de 20 kg. El disponible es 180 − 140 − 20 = 20 kg. Si alguien de ventas mira solo los 180 kg y le confirma 60 kg a un restaurante, se pasa por 60 − 20 = 40 kg del disponible: aun usando todo el mínimo de seguridad, solo quedan 180 − 140 = 40 kg libres, faltan 60 − 40 = 20 kg para cumplir ese pedido y lo vas a descubrir recién al armarlo.</p><p>La regla práctica que sale de acá es simple: el equipo de ventas tiene que ver el disponible, no el físico. El físico es para el depósito; el disponible es para vender.</p><h2>El circuito del pedido: reservar al confirmar, descontar al despachar</h2><p>Separar los tres números solo funciona si cada movimiento tiene un momento claro. Un circuito ordenado para una distribuidora gastronómica se puede armar así:</p><ol><li><strong>Toma del pedido.</strong> El pedido entra por un único lugar, venga por WhatsApp, web o teléfono. Si entra por un canal informal, alguien lo carga en ese lugar antes de confirmarlo.</li><li><strong>Confirmación con reserva.</strong> Al confirmar el pedido, la mercadería pasa de disponible a comprometida. Si no hay disponible suficiente, se avisa en ese momento, no al armar.</li><li><strong>Armado.</strong> Quien arma el pedido trabaja contra lo comprometido. Si encuentra una diferencia (falta una caja, una pieza pesa distinto), la registra antes de cerrar el bulto.</li><li><strong>Despacho y remito.</strong> El remito sale con lo que realmente se cargó, no con lo que se pidió. Recién acá baja el stock físico.</li><li><strong>Entrega.</strong> Si el restaurante rechaza algo en la puerta (un producto golpeado, una temperatura que no corresponde), vuelve al depósito y se registra como devolución, con su estado.</li></ol><p>Dos detalles marcan la diferencia. El primero es fijar un horario de corte: los pedidos confirmados después de cierta hora entran en el reparto siguiente, así el depósito arma sobre una lista cerrada. El segundo es que los pedidos que se cancelan liberen la reserva enseguida; si no, el stock comprometido se infla y terminás rechazando ventas que podías hacer.</p><p>Si tus listas de precios cambian seguido, también conviene que la reserva guarde el precio con el que se confirmó el pedido. Así, si actualizás la lista entre la confirmación y la entrega, el restaurante recibe lo que aceptó y vos sabés exactamente qué cobrar.</p><h2>Productos pesables y cortes: cuando el kilo no es exacto</h2><p>En los productos que se venden por peso, como el cuadril, el lomo o los quesos en horma, el stock se complica porque una unidad física no equivale a una cantidad fija. Una pieza de lomo no pesa lo mismo que la de al lado, y si además entregás el producto limpio, lo que tenés en cámara está en crudo y lo que vendés está limpio.</p><p>Para que el disponible sea confiable en estos productos:</p><ul><li>Registrá cada ingreso en piezas y en kilos. Saber que tenés 4 piezas no alcanza si no sabés cuánto pesan.</li><li>Definí, a partir de tus propias pesadas, una merma de limpieza por producto y revisala cada tanto.</li><li>Cuando el pedido es en kilos limpios, reservá el equivalente en crudo.</li></ul><p>La cuenta es: kilos en crudo necesarios = kilos limpios pedidos / (1 − merma). Y para el precio, costo por kilo limpio = precio por kilo en crudo / (1 − merma).</p><p><em>Ejemplo ilustrativo:</em> un restaurante pide 10 kg de cuadril limpio. Con tus pesadas definiste una merma de limpieza del 15%. Necesitás 10 / (1 − 0,15) = 10 / 0,85 = 11,76 kg de cuadril en crudo. En cámara tenés 4 piezas en crudo que pesan 3,1 kg, 2,9 kg, 3,2 kg y 3,0 kg: en total 12,2 kg. Alcanza, y quedan 12,2 − 11,76 = 0,44 kg en crudo. Si otro cliente pide 5 kg de cuadril limpio, ese pedido necesita 5 / 0,85 = 5,88 kg en crudo y ya no lo podés confirmar con lo que hay. Si compraste ese cuadril a $9.800 el kilo en crudo, el kilo limpio te cuesta $9.800 / 0,85 = $11.529, y ese es el número que tenés que mirar para ponerle precio al corte limpio.</p><p>Un error posible es reservar 10 kg contra un stock de 12,2 kg en crudo, creer que quedan 2,2 kg libres y vender un pedido que después no se puede armar.</p>
+      </div>
+      <!-- Mid CTA -->
+      <aside class="my-10 rounded-2xl border border-brand-gold/40 bg-white p-6 sm:p-8">
+        <p class="text-lg font-bold text-brand-dark">Recibí los pedidos de tus clientes ordenados</p>
+        <p class="mt-2 text-sm text-gray-600">Con ForkCast tus clientes te piden por WhatsApp o web con su lista de precios, y vos ves pedidos, stock y entregas en un solo lugar.</p>
+        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=mid&amp;utm_campaign=stock-distribuidora-pedidos" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-gold text-brand-dark text-sm font-semibold hover:bg-brand-gold-light transition-colors">Empezar gratis</a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-gray-300 text-brand-dark text-sm font-semibold hover:border-brand-gold transition-colors">Escribinos por WhatsApp</a>
+        </div>
+      </aside>
+      <div class="article-content"><h2>Vencimientos, frío y rotación: el stock que existe pero no se puede vender</h2><p> Ese stock tiene que salir del disponible apenas se detecta.</p><p> Y lo que se descarta en las últimas etapas de la cadena, la comercialización minorista y el consumo, se considera desperdicio de alimentos <sup><a href="#fuentes">1</a></sup>; un producto entregado al límite de su vencimiento puede terminar así en la cocina de tu cliente.</p><p>Algunos criterios para que los vencimientos no te desarmen el stock:</p><ul><li><strong>Rotación por vencimiento.</strong> En perecederos, que salga primero lo que vence primero, aunque haya entrado después. En secos de vencimiento largo, que salga primero lo que entró primero.</li><li><strong>Lote y fecha en el ingreso.</strong> Si al recibir no anotás el vencimiento, después no hay forma de saber cuánto de tu disponible es realmente vendible.</li><li><strong>Un margen de vida útil mínimo para despachar.</strong> Acordá con tus clientes cuántos días de vida útil tiene que tener un producto para que lo acepten y bloqueá lo que esté por debajo.</li><li><strong>Un sector físico separado.</strong> Lo que está dañado, devuelto o por vencer va a un lugar distinto del depósito y a un estado distinto en el sistema.</li></ul><p>En Argentina, la Ley 27.454 creó el Plan Nacional de Reducción de Pérdidas y Desperdicio de Alimentos y nombra a los distribuidores entre los actores que busca movilizar para reducirlos <sup><a href="#fuentes">2</a></sup>. Más allá de la norma, el incentivo es directo: cada producto que se vence en tu cámara es plata que ya pagaste y no vas a cobrar.</p><h2>Conteos e indicadores: cómo saber si tu stock dice la verdad</h2><p>Un circuito bien armado reduce las diferencias, pero no las elimina. Por eso hay que contrastar seguido el stock teórico con el real. Un inventario general una vez al año sirve de poco para vender bien el martes que viene; lo que sirve es contar poco y seguido.</p><p>Una forma práctica es el conteo cíclico:</p><ul><li>Separá los productos según cuánto se mueven y cuánto valen. Los de alta rotación o alto valor (carnes, lácteos, aceites) se cuentan más seguido; los secos de baja rotación, menos.</li><li>Contá todos los días una porción chica del catálogo, en un horario en que no se esté armando.</li><li>Cuando aparece una diferencia, no la ajustes sin más: buscá el origen (un ingreso mal cargado, un pedido armado con otra cantidad, una rotura sin registrar).</li><li>Quien cuenta no debería ser la misma persona que mueve ese producto en el día.</li></ul><p>Con los conteos podés seguir dos indicadores sencillos. La exactitud de stock es la cantidad de artículos contados sin diferencia dividida por la cantidad de artículos contados. Los pedidos con faltante son los pedidos que salieron incompletos divididos por el total de pedidos despachados.</p><p><em>Ejemplo ilustrativo:</em> en una semana contaste 40 artículos y 34 coincidieron con el sistema: la exactitud fue 34 / 40 = 85%. En esa misma semana despachaste 250 pedidos y 18 salieron con algún faltante: 18 / 250 = 7,2% de pedidos incompletos. Si al revisar los 6 artículos con diferencia ves que 4 son pesables, ya sabés dónde mirar primero.</p><p>Lo importante no es el número de una semana aislada sino la tendencia. Si la exactitud sube y los pedidos con faltante bajan, el circuito está funcionando.</p><h2>Cuando igual falta: sustitución, aviso y remito real</h2><p>Aun con todo ordenado, va a haber días en que falte algo: el proveedor no entregó, se rompió una caja, una pieza vino con más hueso del esperado. Lo que define la relación con el restaurante es cómo manejás ese momento.</p><ul><li><strong>Avisá antes de salir, no en la puerta.</strong> Para un restaurante, enterarse del faltante cuando ya llegó el reparto deja sin margen para resolver antes del servicio.</li><li><strong>Ofrecé una alternativa concreta.</strong> Otra presentación, otro producto equivalente o una entrega complementaria, con el precio claro. Que decida el cliente; no sustituyas sin preguntar.</li><li><strong>Que el remito diga lo que se entregó.</strong> Si faltaron dos cajas, el remito tiene que mostrar las que bajaron del camión, y lo que se cobra tiene que salir de ese remito.</li><li><strong>Registrá el motivo del faltante.</strong> Así, en los conteos, podés separar los faltantes por falta de reposición de los que vienen de errores de stock.</li></ul><p><em>Ejemplo ilustrativo:</em> un restaurante pidió 6 cajas de crema de leche a $48.000 la caja, por un total de 6 × $48.000 = $288.000. Al armar, solo hay 4 cajas en condiciones. El remito sale con 4 cajas: 4 × $48.000 = $192.000. Si se cobra por lo pedido en lugar de por lo entregado, aparece una diferencia de $288.000 − $192.000 = $96.000 que el restaurante va a reclamar, y ese reclamo cuesta más tiempo y confianza que la venta perdida.</p><p>Este punto también ordena tu propio stock: si cobrás por lo entregado, lo que no salió sigue en el depósito o queda claro que nunca estuvo, y el sistema refleja la realidad.</p><h2>Preguntas frecuentes</h2><h3>¿Cada cuánto conviene contar el stock en una distribuidora?</h3><p>Depende de cuánto se mueve cada producto. Como criterio, los artículos de alta rotación o alto valor se cuentan con más frecuencia, en porciones chicas, y los de baja rotación con menos. Contar un poco todos los días da más información útil para vender que un inventario general esporádico.</p><h3>¿El stock se descuenta al tomar el pedido o al facturar?</h3><p>Conviene separar dos momentos: al confirmar el pedido, la mercadería pasa a comprometida y deja de estar disponible para vender; al despachar con remito, baja el stock físico. Si esperás a facturar para descontar, entre la toma del pedido y la factura vas a mostrar como libre mercadería que ya vendiste.</p><h3>¿Cómo manejo el stock de carnes y otros productos que se venden por kilo?</h3><p>Registrá cada ingreso en piezas y en kilos, definí una merma de limpieza propia por producto y, cuando el pedido es en kilos limpios, reservá el equivalente en crudo dividiendo por (1 − merma). Así el disponible no se infla.</p><h3>¿Qué hago con la mercadería próxima a vencer?</h3><p>Sacala del disponible general, ubicala en un sector separado y decidí con tiempo qué hacer con ella: priorizarla en pedidos de clientes que la consumen rápido, ofrecerla con aviso claro o darla de baja. Lo que no conviene es despacharla sin avisar a un restaurante que después la va a rechazar.</p><h2>Cómo ayuda ForkCast</h2><p>ForkCast es una plataforma que conecta a restaurantes con sus proveedores. Del lado de la distribuidora, los pedidos llegan ordenados por WhatsApp y por web a un mismo lugar, con listas de precios por cliente. Eso apunta directo a uno de los problemas de esta nota: pedidos que entran por canales distintos y que nadie suma hasta que se arma el camión.</p><p>También acompaña el tramo final del circuito: las entregas se asignan a quien reparte y se factura lo realmente entregado, así el remito y el cobro cuentan la misma historia. Y del lado del restaurante, quien compra puede controlar lo que recibe y comparar precios entre proveedores, con lo que las diferencias se detectan en el momento y no a fin de mes.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="fuentes">
+<li>Se considera desperdicio de alimentos a lo que se descarta en las últimas etapas de la cadena: la comercialización minorista y el consumo. Fuentes: <a href="https://www.argentina.gob.ar/normativa/nacional/norma-328676/texto" target="_blank" rel="noopener nofollow">Ministerio de Agricultura, Ganadería y Pesca (Resolución 44/2019, argentina.gob.ar)</a>, <a href="https://www.fao.org/fao-stories/article/es/c/1310221/" target="_blank" rel="noopener nofollow">FAO</a>.</li>
+<li>La Ley 27.454 creó en Argentina el Plan Nacional de Reducción de Pérdidas y Desperdicio de Alimentos, que busca reducirlos movilizando, entre otros, a productores, procesadores y distribuidores. Fuentes: <a href="https://www.argentina.gob.ar/normativa/nacional/315735/texto" target="_blank" rel="noopener nofollow">Argentina.gob.ar (Información Legislativa)</a>, <a href="https://www.boletinoficial.gob.ar/detalleAviso/primera/194679/20181029" target="_blank" rel="noopener nofollow">Boletín Oficial de la República Argentina</a>.</li>
+</ol>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="mt-12 rounded-2xl bg-brand-dark p-8 sm:p-10 text-center">
+        <h2 class="text-2xl font-bold text-white mb-3">Ordená tus compras con ForkCast</h2>
+        <p class="text-gray-300 mb-6 max-w-lg mx-auto">Restaurantes: pedile a todos tus proveedores desde un solo lugar y compará precios, gratis. Distribuidoras: recibí pedidos ordenados por WhatsApp y web.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=stock-distribuidora-pedidos" class="inline-flex items-center justify-center px-8 py-3.5 bg-brand-gold text-brand-dark font-semibold rounded-xl hover:bg-brand-gold-light transition-colors">
+            Empezar gratis
+          </a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-3.5 text-white font-semibold rounded-xl border border-gray-600 hover:border-brand-gold hover:text-brand-gold transition-colors">
+            <svg class="mr-2 w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribinos por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Related articles -->
+      
+    <section class="mt-16 pt-12 border-t border-gray-200">
+      <h2 class="text-2xl font-bold text-brand-dark mb-8">Más artículos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <a href="/guia-gestion-proveedores" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #2A3C2E">Guía</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Guía de gestión de proveedores para restaurantes</h3>
+          </div>
+        </a>
+
+        <a href="/blog/reparto-distribuidora-gastronomica.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Cómo organizar el reparto de una distribuidora gastronómica</h3>
+          </div>
+        </a>
+
+        <a href="/blog/conseguir-clientes-restaurantes.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Cómo conseguir más restaurantes para tu distribuidora</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+    </article>
+  </main>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="wpp-float" aria-label="Contactar por WhatsApp">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-brand-darker text-gray-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm">&copy; 2026 ForkCast. Todos los derechos reservados.</p>
+      <div class="flex gap-6 text-sm">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#contacto" class="hover:text-brand-gold transition-colors">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
