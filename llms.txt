@@ -32,6 +32,12 @@ ForkCast no es un ERP, un POS ni un sistema de gestión integral del restaurante
 
 - [Inicio](https://www.forkcast.tech/): qué es ForkCast y planes
 - [Para proveedores y distribuidoras](https://www.forkcast.tech/proveedores)
+- [Software para restaurantes: compras, proveedores y costos](https://www.forkcast.tech/software-compras-restaurantes)
+- [Pedidos a proveedores por WhatsApp, ordenados](https://www.forkcast.tech/pedidos-a-proveedores-whatsapp)
+- [Comparador de precios de proveedores (Plan Pro)](https://www.forkcast.tech/comparador-precios-proveedores)
+- [Costo por plato y CMV con precios reales (Plan Integral)](https://www.forkcast.tech/costo-por-plato-restaurante)
+- [ForkCast y Abasto: comparación](https://www.forkcast.tech/alternativa-abasto)
+- [Software para restaurantes en Córdoba](https://www.forkcast.tech/software-restaurantes-cordoba)
 - [Guía de gestión de proveedores](https://www.forkcast.tech/guia-gestion-proveedores)
 - [Recursos y plantillas](https://www.forkcast.tech/recursos)
 - [Blog](https://www.forkcast.tech/blog/): guías prácticas de compras, proveedores y costos gastronómicos. Los datos citados llevan al menos dos fuentes confiables enlazadas al pie de cada nota.

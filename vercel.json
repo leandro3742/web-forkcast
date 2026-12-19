@@ -215,6 +215,36 @@
       "source": "/blog/proveedores-centralizados-franquicia",
       "destination": "/blog/compras-centralizadas-cadena.html",
       "permanent": true
+    },
+    {
+      "source": "/software-compras-restaurantes.html",
+      "destination": "/software-compras-restaurantes",
+      "permanent": true
+    },
+    {
+      "source": "/pedidos-a-proveedores-whatsapp.html",
+      "destination": "/pedidos-a-proveedores-whatsapp",
+      "permanent": true
+    },
+    {
+      "source": "/comparador-precios-proveedores.html",
+      "destination": "/comparador-precios-proveedores",
+      "permanent": true
+    },
+    {
+      "source": "/costo-por-plato-restaurante.html",
+      "destination": "/costo-por-plato-restaurante",
+      "permanent": true
+    },
+    {
+      "source": "/alternativa-abasto.html",
+      "destination": "/alternativa-abasto",
+      "permanent": true
+    },
+    {
+      "source": "/software-restaurantes-cordoba.html",
+      "destination": "/software-restaurantes-cordoba",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -245,6 +275,30 @@
     {
       "source": "/guia-gestion-proveedores",
       "destination": "/guia-gestion-proveedores.html"
+    },
+    {
+      "source": "/software-compras-restaurantes",
+      "destination": "/software-compras-restaurantes.html"
+    },
+    {
+      "source": "/pedidos-a-proveedores-whatsapp",
+      "destination": "/pedidos-a-proveedores-whatsapp.html"
+    },
+    {
+      "source": "/comparador-precios-proveedores",
+      "destination": "/comparador-precios-proveedores.html"
+    },
+    {
+      "source": "/costo-por-plato-restaurante",
+      "destination": "/costo-por-plato-restaurante.html"
+    },
+    {
+      "source": "/alternativa-abasto",
+      "destination": "/alternativa-abasto.html"
+    },
+    {
+      "source": "/software-restaurantes-cordoba",
+      "destination": "/software-restaurantes-cordoba.html"
     }
   ]
 }
