@@ -27,7 +27,8 @@ const MIN_SOURCES = 2;
 const DEBUG = !!process.env.DEBUG_SOURCES;
 // Lector propio: Claude lee el mismo texto que después se comprueba (WebFetch le pasa un resumen)
 const PAGETEXT = resolve(dirname(fileURLToPath(import.meta.url)), "pagetext.mjs");
-const READ_CMD = `/opt/homebrew/bin/node ${PAGETEXT}`;
+// process.execPath = el node que está corriendo este script (Mac: /opt/homebrew/bin/node; nube: otro).
+const READ_CMD = `${process.execPath} ${PAGETEXT}`;
 
 const countWords = (html) => html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
 

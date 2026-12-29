@@ -4,9 +4,11 @@
 // 2 dominios distintos.
 
 import { execFileSync } from "node:child_process";
-import { rmSync, writeFileSync } from "node:fs";
+import { existsSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+// pdftotext de Homebrew en la Mac; en la nube el del PATH (paquete poppler-utils).
+const PDFTOTEXT = existsSync("/opt/homebrew/bin/pdftotext") ? "/opt/homebrew/bin/pdftotext" : "pdftotext";
 
 const RESEARCH_MODEL = "gpt-4.1";
 const MIN_SOURCES = 2;
@@ -91,7 +93,7 @@ export async function readableText(url) {
     const file = join(tmpdir(), `forkcast-read-${process.pid}.pdf`);
     writeFileSync(file, Buffer.from(await res.arrayBuffer()));
     try {
-      return execFileSync("/opt/homebrew/bin/pdftotext", ["-q", "-layout", file, "-"], { maxBuffer: 50 * 1024 * 1024 }).toString();
+      return execFileSync(PDFTOTEXT, ["-q", "-layout", file, "-"], { maxBuffer: 50 * 1024 * 1024 }).toString();
     } finally {
       rmSync(file, { force: true });
     }
@@ -127,7 +129,7 @@ async function pageText(url) {
       const file = join(tmpdir(), `forkcast-src-${process.pid}-${pageCache.size}.pdf`);
       writeFileSync(file, Buffer.from(await res.arrayBuffer()));
       try {
-        text = normalize(execFileSync("/opt/homebrew/bin/pdftotext", ["-q", file, "-"], { maxBuffer: 50 * 1024 * 1024 }).toString());
+        text = normalize(execFileSync(PDFTOTEXT, ["-q", file, "-"], { maxBuffer: 50 * 1024 * 1024 }).toString());
       } finally {
         rmSync(file, { force: true });
       }
