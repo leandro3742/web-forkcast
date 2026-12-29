@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema para distribuidoras de bebidas: pedidos sin errores</title>
+  <meta name="description" content="Cómo tomar pedidos de bares y restaurantes sin errores: catálogo, listas de precios, stock, remitos y entregas, con ejemplos en pesos.">
+  <meta name="keywords" content="sistema para distribuidoras de bebidas, restaurante, gastronomia, gestion, ForkCast">
+  <meta name="author" content="ForkCast">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.forkcast.tech/blog/sistema-distribuidora-bebidas.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.forkcast.tech/blog/sistema-distribuidora-bebidas.html">
+  <meta property="og:title" content="Sistema para distribuidoras de bebidas: pedidos sin errores">
+  <meta property="og:description" content="Cómo tomar pedidos de bares y restaurantes sin errores: catálogo, listas de precios, stock, remitos y entregas, con ejemplos en pesos.">
+  <meta property="og:image" content="https://www.forkcast.tech/forkcast-logo.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ForkCast">
+  <meta property="article:published_time" content="2026-12-29">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sistema para distribuidoras de bebidas: pedidos sin errores">
+  <meta name="twitter:description" content="Cómo tomar pedidos de bares y restaurantes sin errores: catálogo, listas de precios, stock, remitos y entregas, con ejemplos en pesos.">
+  <meta name="twitter:image" content="https://www.forkcast.tech/forkcast-logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../forkcast-logo.png">
+  <link rel="apple-touch-icon" href="../forkcast-logo.png">
+
+  <!-- Structured Data — BlogPosting -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Sistema para distribuidoras de bebidas: pedidos sin errores",
+    "description": "Cómo tomar pedidos de bares y restaurantes sin errores: catálogo, listas de precios, stock, remitos y entregas, con ejemplos en pesos.",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "author": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.forkcast.tech/forkcast-logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.forkcast.tech/blog/sistema-distribuidora-bebidas.html"
+    },
+    "keywords": "sistema para distribuidoras de bebidas",
+    "wordCount": 2526,
+    "articleSection": "Proveedores"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#2A3C2E',
+              darker: '#1E2E22',
+              green: '#4A8C5C',
+              gold: '#C9A84C',
+              'gold-light': '#D4B85A',
+              light: '#F5F5F0',
+              circle: '#3D5A42',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .article-content h2 { font-size: 1.5rem; font-weight: 700; color: #2A3C2E; margin-top: 2rem; margin-bottom: 0.75rem; line-height: 1.3; }
+    .article-content h3 { font-size: 1.25rem; font-weight: 600; color: #3D5A42; margin-top: 1.5rem; margin-bottom: 0.5rem; line-height: 1.4; }
+    .article-content p { margin-bottom: 1rem; line-height: 1.75; color: #374151; }
+    .article-content ul, .article-content ol { margin-bottom: 1rem; padding-left: 1.5rem; color: #374151; }
+    .article-content ul { list-style-type: disc; }
+    .article-content ol { list-style-type: decimal; }
+    .article-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+    .article-content strong { color: #2A3C2E; }
+    .article-content a { color: #4A8C5C; text-decoration: underline; }
+    .article-content sup a { text-decoration: none; font-weight: 600; }
+    .article-content ol.fuentes { font-size: 0.875rem; }
+
+    .wpp-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 100;
+      width: 60px; height: 60px; border-radius: 50%; background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .wpp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5); }
+  </style>
+  <!-- Google Analytics 4 (Consent Mode v2: sin cookies hasta que el visitante acepta) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    var fcConsent = null;
+    try { fcConsent = localStorage.getItem('fc_cookie_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      analytics_storage: fcConsent === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-P26D808QF6');
+    // Eventos de conversión: clic en registro, WhatsApp y email
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('app.forkcast.tech/register') !== -1) gtag('event', 'sign_up_click', { link_url: h });
+      else if (h.indexOf('wa.me/') !== -1) gtag('event', 'contact_whatsapp', { link_url: h });
+      else if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { link_url: h });
+    });
+    // Aviso de cookies: se muestra hasta que el visitante elige
+    document.addEventListener('DOMContentLoaded', function () {
+      if (fcConsent === 'granted' || fcConsent === 'denied') return;
+      var bar = document.createElement('div');
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-label', 'Aviso de cookies');
+      bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#2A3C2E;color:#F5F5F0;border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:14px/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between';
+      bar.innerHTML = '<span style="flex:1 1 260px">Usamos cookies para medir cómo se usa el sitio. <a href="/legal/privacidad" style="color:#C9A84C;text-decoration:underline">Más información</a></span>' +
+        '<span style="display:flex;gap:8px"><button type="button" data-fc="denied" style="background:transparent;color:#F5F5F0;border:1px solid #3D5A42;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer">Rechazar</button>' +
+        '<button type="button" data-fc="granted" style="background:#C9A84C;color:#2A3C2E;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer">Aceptar</button></span>';
+      bar.addEventListener('click', function (e) {
+        var v = e.target.getAttribute && e.target.getAttribute('data-fc');
+        if (!v) return;
+        try { localStorage.setItem('fc_cookie_consent', v); } catch (err) {}
+        gtag('consent', 'update', { analytics_storage: v });
+        bar.remove();
+      });
+      document.body.appendChild(bar);
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P26D808QF6"></script>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 left-0 right-0 bg-brand-dark/95 backdrop-blur-sm border-b border-brand-circle/30 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="/" class="text-xl font-bold text-white flex items-center gap-2">
+        <img src="../forkcast-logo.png" alt="ForkCast" class="h-8 w-8 rounded">
+        ForkCast
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="bg-brand-gold text-brand-dark px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-300 hover:text-brand-gold" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-brand-circle/30 bg-brand-dark">
+      <div class="px-4 py-4 space-y-3 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="block hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="block hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="block hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="block hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="block hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="block bg-brand-gold text-brand-dark text-center px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="pt-20 bg-brand-light">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <nav class="text-sm text-gray-500" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-brand-green transition-colors">Inicio</a>
+        <span class="mx-2">/</span>
+        <a href="/blog/" class="hover:text-brand-green transition-colors">Blog</a>
+        <span class="mx-2">/</span>
+        <span class="text-brand-dark font-medium">Proveedores</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Article -->
+  <main class="bg-brand-light pb-20">
+    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <header class="pb-8 border-b border-gray-200 mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wide px-3 py-1 rounded-full text-white" style="background-color: #5B8C8A">Proveedores</span>
+          <span class="text-sm text-gray-400">13 min de lectura</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">Sistema para distribuidoras de bebidas: pedidos sin errores</h1>
+        <div class="mt-4 flex items-center gap-4 text-sm text-gray-500">
+          <time datetime="2026-12-29">29 de diciembre de 2026</time>
+          <span>|</span>
+          <span>Por ForkCast</span>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <div class="article-content">
+        <p>Un <strong>sistema para distribuidoras de bebidas</strong> sirve para que cada pedido de un bar o restaurante entre con el producto exacto, la presentación correcta, el precio que le corresponde a ese cliente y una fecha de entrega confirmada. Para tomar pedidos sin errores necesitás cuatro cosas: un catálogo sin ambigüedades, listas de precios con vigencia, stock disponible a la vista y un registro de lo que realmente se entregó. En esta nota vas a ver cómo armar cada parte, con ejemplos en pesos y un orden posible para ponerlo en marcha.</p><h2>Qué tiene que resolver un sistema para distribuidoras de bebidas</h2><p>Antes de mirar pantallas o pedir demostraciones, conviene definir qué trabajo tiene que hacer la herramienta. Un pedido pasa por varias manos: quien compra en el restaurante, quien lo recibe en la distribuidora, quien prepara la carga, quien reparte y quien factura. Si cada persona trabaja con una versión distinta, el error aparece aunque todas hagan bien su parte.</p><p>El sistema tiene que sostener una sola versión del pedido y responder, en cualquier momento, estas preguntas:</p><ul><li><strong>Quién pidió:</strong> el local, la persona autorizada y la dirección de entrega.</li><li><strong>Qué pidió:</strong> producto, tamaño, presentación y cantidad.</li><li><strong>A qué precio:</strong> la lista asignada a ese cliente y su fecha de vigencia.</li><li><strong>Cuándo se entrega:</strong> el día, la franja horaria y las indicaciones de recepción.</li><li><strong>Qué se entregó:</strong> cantidades recibidas, faltantes, rechazos y devoluciones.</li></ul><p>Si para responder alguna de esas preguntas tenés que buscar un audio, llamar a quien maneja el depósito o revisar un cuaderno, ahí tenés el primer punto para ordenar.</p><h2>Dónde nacen los errores al tomar pedidos de bares</h2><p>Los pedidos de bebidas tienen una trampa propia: el mismo producto se puede nombrar por botella, pack, cajón, caja o barril. A eso se suman los tamaños, las variantes con y sin azúcar y los envases retornables. Un mensaje corto puede ser clarísimo para quien lo escribe y tener tres lecturas posibles para quien lo recibe.</p><p>Estos son los puntos que vale la pena revisar en tu operación:</p><ul><li><strong>Unidad sin aclarar:</strong> “mandame 10 de tónica” no dice si son botellas o packs.</li><li><strong>Referencia al pasado:</strong> “lo mismo de siempre” obliga a adivinar cuál es el pedido de referencia.</li><li><strong>Pedidos partidos:</strong> una parte llega por mensaje, otra por audio y otra por llamada.</li><li><strong>Agregados fuera de hora:</strong> alguien suma productos cuando la carga ya está armada.</li><li><strong>Doble carga:</strong> dos personas anotan el mismo pedido porque nadie marcó que estaba tomado.</li></ul><p><strong>Ejemplo ilustrativo:</strong> un bar escribe “10 de tónica” y necesita 10 botellas. La distribuidora vende esa tónica solo en packs de 6 botellas, a $9.000 el pack. Quien toma el pedido carga 10 packs: son 60 botellas por $90.000. Lo correcto era ofrecer 2 packs, es decir, 12 botellas por $18.000. La confusión suma 48 botellas y $72.000 de más, y además ocupa lugar en el reparto de ida y de vuelta.</p><p>Ese error no se evita pidiendo más atención. Se evita haciendo que nadie pueda cargar una cantidad sin elegir también la presentación.</p><h2>Cómo armar un catálogo que no deje dudas</h2><p>El catálogo es la base de todo lo demás. Cada presentación que vendés tiene que ser un artículo separado, con su propio código. Una gaseosa en botella individual y la misma gaseosa en pack no son una sola línea con una aclaración al costado: son dos artículos, o un artículo con una única unidad de venta bien definida.</p><p>Una ficha útil incluye:</p><ul><li><strong>Nombre completo:</strong> tipo de bebida, marca, variedad y tamaño, siempre en el mismo orden.</li><li><strong>Unidad de venta:</strong> botella, pack, cajón, caja o barril.</li><li><strong>Contenido:</strong> cuántas unidades trae y de qué volumen.</li><li><strong>Envase:</strong> retornable o descartable.</li><li><strong>Mínimo de venta:</strong> si no vendés unidades sueltas, que se vea antes de confirmar.</li><li><strong>Nombres alternativos:</strong> cómo lo piden los bares en la práctica.</li></ul><p>En las bebidas alcohólicas podés sumar la graduación, que ayuda a distinguir variantes parecidas. Es un dato fácil de relevar, porque los envases deben mostrarla en un lugar visible, junto con las leyendas “Beber con moderación” y “Prohibida su venta a menores de 18 años” <sup><a href="#fuentes">2</a></sup>.</p><p>Los nombres alternativos merecen un rato de trabajo. Revisá los mensajes de las últimas semanas y anotá las abreviaturas que usa cada local. Si un bar le dice “la chica” a una botella determinada, registrá esa equivalencia. Así, quien cubre un franco puede interpretar el pedido sin depender de la memoria de otra persona.</p><p>Por último, dá de baja lo que ya no trabajás. Un producto discontinuado que sigue visible genera pedidos que después vas a tener que cancelar.</p><h2>Listas de precios por cliente: vigencia antes que velocidad</h2><p>En Argentina, una lista sin fecha es una discusión en puerta. El Índice de Precios al Consumidor acumuló una suba de 28,3% en los primeros once meses de 2026 <sup><a href="#fuentes">1</a></sup>. Ese número no te dice cuánto ajustar tus bebidas, pero muestra por qué un precio guardado en un chat viejo no puede funcionar como referencia.</p><p>Cada lista debería tener nombre, fecha de inicio y clientes asignados. También necesitás una regla escrita para los pedidos que quedan en el medio: los que entran antes de un cambio y se entregan después. Podés respetar el precio del día de la confirmación o aplicar el vigente al momento de la entrega. Lo importante es elegir un criterio, comunicarlo antes y usarlo siempre igual.</p><p><strong>Ejemplo ilustrativo:</strong> el cajón de cerveza pasa de $24.000 a $25.200, un aumento del 5%. Un restaurante pide 30 cajones. Con la lista anterior, el total es de $720.000; con la nueva, de $756.000. Si quien vende confirma con una lista y quien factura usa la otra, aparece una diferencia de $36.000 en un solo pedido.</p><p>Para evitarlo, seguí este orden cada vez que actualices precios:</p><ol><li>Prepará la lista nueva sin publicarla y controlá los artículos con mayor variación.</li><li>Definí desde qué día y hora rige.</li><li>Avisá a los clientes con el detalle de lo que cambia, no solo con un porcentaje general.</li><li>Reemplazá la lista anterior en todos los canales al mismo tiempo.</li><li>Revisá los pedidos pendientes y aplicá la regla que definiste.</li></ol><p>Los acuerdos especiales también van en el sistema. Si un local tiene una bonificación por volumen, registrá desde qué cantidad se aplica, sobre qué productos y hasta cuándo. Una condición que solo recuerda quien la negoció se pierde en la primera ausencia.</p>
+      </div>
+      <!-- Mid CTA -->
+      <aside class="my-10 rounded-2xl border border-brand-gold/40 bg-white p-6 sm:p-8">
+        <p class="text-lg font-bold text-brand-dark">Recibí los pedidos de tus clientes ordenados</p>
+        <p class="mt-2 text-sm text-gray-600">Con ForkCast tus clientes te piden por WhatsApp o web con su lista de precios, y vos ves pedidos, stock y entregas en un solo lugar.</p>
+        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=mid&amp;utm_campaign=sistema-distribuidora-bebidas" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-gold text-brand-dark text-sm font-semibold hover:bg-brand-gold-light transition-colors">Empezar gratis</a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-gray-300 text-brand-dark text-sm font-semibold hover:border-brand-gold transition-colors">Escribinos por WhatsApp</a>
+        </div>
+      </aside>
+      <div class="article-content"><h2>Cómo tomar un pedido por WhatsApp paso a paso</h2><p>WhatsApp puede ser un buen canal de entrada, siempre que el pedido no quede viviendo en la conversación. El mensaje inicia el proceso; el registro ordenado es lo que se prepara, se entrega y se factura.</p><ol><li><strong>Identificá el local.</strong> Si una persona compra para dos sucursales, confirmá a cuál va la mercadería antes de seguir.</li><li><strong>Pasá cada línea al catálogo.</strong> Producto, presentación y cantidad. Si falta un dato, preguntá por esa línea puntual.</li><li><strong>Verificá disponibilidad.</strong> Hacelo antes de confirmar, no cuando el depósito arma la carga.</li><li><strong>Aplicá la lista asignada.</strong> Evitá escribir precios a mano.</li><li><strong>Enviá un resumen.</strong> Incluí cantidades, precios, total, fecha y franja de entrega.</li><li><strong>Pedí una confirmación explícita.</strong> Un “confirmado” sobre el resumen vale más que un emoji en medio de la charla.</li><li><strong>Cerrá el pedido.</strong> Desde ahí, cualquier cambio queda registrado con hora y responsable.</li></ol><p>El resumen tiene que leerse en segundos. Una línea bien escrita sería: “2 packs x 6 botellas de tónica de 500 ml, total 12 botellas”. Repetir el total en unidades parece un detalle menor, pero le permite a quien compra detectar enseguida si pidió de más.</p><p>Fijá además un horario de corte por zona o día de reparto. Si un agregado llega después, tratá de no sumarlo de palabra: cargalo como pedido nuevo para el próximo recorrido o aprobalo como excepción, con aviso al depósito. Y si el local manda audios, respondé con el resumen escrito. No hace falta pedirle que cambie su forma de comunicarse para que vos trabajes con información ordenada.</p><h2>Stock disponible, reemplazos y temporada alta</h2><p>El stock que ves en el depósito no es el que podés prometer. A la mercadería física tenés que restarle lo que ya está comprometido en otros pedidos. Esa diferencia es el stock disponible, y es el único número que le sirve a quien vende.</p><p><strong>Ejemplo ilustrativo:</strong> hay 40 cajones de cerveza en el depósito y 28 están reservados para entregas confirmadas. Quedan 12 disponibles. Un bar pide 15. En lugar de aceptar todo y avisar el faltante en la puerta, confirmás 12 para mañana y ofrecés los 3 restantes para el reparto siguiente.</p><p>Los reemplazos necesitan permiso. Cambiar una marca de agua puede ser aceptable para un restaurante y un problema para otro que la tiene impresa en la carta. Guardá la preferencia de cada cliente con tres opciones simples: acepta reemplazo, consultar antes o no reemplazar. Si hay cambio, mostrá producto y precio nuevos antes de despachar.</p><p>La temporada también modifica cuánto margen de maniobra tenés. En el segmento de la cerveza artesanal, por ejemplo, el verano es la época más fuerte <sup><a href="#fuentes">4</a></sup>. Si trabajás esa categoría, revisá con anticipación los pedidos del verano anterior, hablá con los bares que más compran y acordá fechas de entrega antes de que se junten las urgencias.</p><p>En el depósito, separá lo reservado de lo disponible y ubicá adelante lo que vence primero. Si un lote tiene fecha cercana, avisalo al ofrecerlo: quien compra puede decidir según su rotación y vos evitás un rechazo en la recepción.</p><h2>De la carga al remito: registrar lo que realmente se entregó</h2><p>Un pedido bien tomado todavía puede terminar mal si la entrega no deja registro. Quien prepara debería trabajar sobre el pedido confirmado, marcar cada línea y anotar los faltantes antes de que salga el vehículo. Quien reparte tiene que llegar con esa versión actualizada.</p><p>En la puerta del local, el control puede seguir esta secuencia:</p><ul><li>Contar bultos por producto y presentación.</li><li>Revisar roturas, pérdidas y fechas visibles.</li><li>Anotar en el remito lo recibido, lo faltante y lo rechazado.</li><li>Registrar los envases retornables que vuelven, separados de la mercadería vendida.</li><li>Dejar constancia de quién recibió y a qué hora.</li></ul><p><strong>Ejemplo ilustrativo:</strong> un restaurante pide 10 cajones de cerveza a $25.200, 6 packs de agua a $7.000 y 4 cajas de vino a $48.000. El pedido suma $252.000 + $42.000 + $192.000 = $486.000. En la entrega se rechaza 1 cajón con botellas rotas y falta 1 caja de vino. Lo recibido es: 9 cajones por $226.800, 6 packs por $42.000 y 3 cajas por $144.000. El total entregado es de $412.800, con una diferencia de $73.200 respecto del pedido.</p><p>Si facturás los $486.000 originales, el reclamo va a llegar igual, solo que más tarde y con menos memoria de lo que pasó. Si la diferencia queda registrada en el momento, administración trabaja con la cantidad correcta y ventas sabe que tiene que resolver una caja pendiente.</p><p>Definí también qué ocurre con ese faltante. Puede cancelarse o pasar a una nueva entrega, pero no debería quedar abierto sin fecha. El local necesita saber si espera la caja o si tiene que cubrirla por otro lado.</p><h2>Cómo elegir el sistema, ponerlo en marcha y medirlo</h2><p>Pedí una demostración con tus propios casos, no con un pedido perfecto. Llevá un producto con varias presentaciones, dos clientes con listas distintas, un faltante y una entrega parcial. Si la herramienta resuelve esos cuatro casos sin planillas paralelas, vale la pena seguir evaluándola.</p><p>Después, arrancá en etapas:</p><ol><li><strong>Ordená los datos.</strong> Limpiá catálogo, clientes, direcciones y listas vigentes.</li><li><strong>Probá con un grupo chico.</strong> Elegí locales con formas de pedir distintas, incluido alguno que mande audios.</li><li><strong>Definí responsables.</strong> Una persona actualiza precios, otra valida stock y cada función tiene reemplazo.</li><li><strong>Corregí antes de ampliar.</strong> Sumá clientes cuando el grupo inicial funcione sin doble registro.</li></ol><p>Para saber si mejoraste, contá los pedidos con diferencias y clasificá la causa: unidad, precio, faltante, rotura o dirección. <strong>Ejemplo ilustrativo:</strong> en un mes entregás 120 pedidos y 9 tienen diferencias, un 7,5%. De esos 9, 5 fueron por unidad mal cargada, 3 por faltantes y 1 por precio. Corregís primero las presentaciones del catálogo. Al mes siguiente hay 5 pedidos con diferencias sobre 125, un 4%.</p><p>El historial también sirve para mirar qué productos perdieron movimiento. En vino, el contexto invita a prestar atención: en 2025 se consumieron en Argentina 15,77 litros per cápita, el valor más bajo del que se tiene registro según datos del INV <sup><a href="#fuentes">3</a></sup>. Eso no describe a tu cartera, así que compará tus propios pedidos por cliente y etiqueta antes de decidir qué reponer y qué dejar de ofrecer.</p><h2>Preguntas frecuentes</h2><h3>¿Puedo seguir tomando pedidos por WhatsApp si uso un sistema?</h3><p>Sí. Lo que cambia es dónde queda el pedido. El cliente puede escribir por WhatsApp, pero la distribuidora trabaja sobre un registro con productos, cantidades, precios y fecha confirmados. Evitá que el depósito prepare mercadería leyendo directamente el chat.</p><h3>¿Qué hago cuando un cliente pide “lo mismo de siempre”?</h3><p>Buscá su último pedido confirmado y mandale el detalle completo, con precios y disponibilidad actuales. Pedile que confirme o corrija cantidades. No lo despaches de forma automática, porque el último pedido pudo incluir una compra excepcional por un evento.</p><h3>¿Cada cuánto conviene actualizar la lista de precios?</h3><p>Cuando cambien tus costos o tus condiciones comerciales, no por costumbre. Lo indispensable es que cada versión tenga fecha de inicio, que reemplace a la anterior en todos los canales y que exista una regla para los pedidos ya confirmados.</p><h3>¿Una planilla alcanza para una distribuidora chica?</h3><p>Puede alcanzar si una sola persona carga los pedidos, hay pocas listas y el stock se actualiza en el momento. Empieza a quedar corta cuando circulan copias distintas, hay que volver a escribir los mensajes o nadie puede explicar la diferencia entre lo pedido y lo entregado.</p><h3>¿Quién debería autorizar un cambio en un pedido confirmado?</h3><p>Definí una persona responsable por turno y un reemplazo. Del lado del restaurante, registrá quién puede pedir cambios. Cada modificación tiene que llegar al depósito y a reparto antes de la carga; si ya salió, conviene tratarla como un pedido nuevo.</p><h2>Cómo ayuda ForkCast a ordenar pedidos y entregas</h2><p>ForkCast conecta a restaurantes con sus proveedores en un mismo lugar. Del lado de la distribuidora, permite recibir pedidos ordenados por WhatsApp y web y manejar listas de precios por cliente. También acompaña las entregas con repartidor y permite facturar lo realmente entregado, de modo que un faltante o un rechazo no quede perdido entre el remito y la administración.</p><p>Del otro lado, el restaurante puede comprarles a todos sus proveedores desde la web o WhatsApp y controlar lo que recibe. Así, las dos partes miran el mismo pedido cuando hay que revisar una cantidad o un precio. Si estás por ordenar tu operación, empezá por el catálogo y las listas: con esa base clara, pasar los pedidos a ForkCast resulta mucho más simple.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="fuentes">
+<li>El Índice de Precios al Consumidor acumuló una suba de 28,3% en los primeros once meses de 2026. Fuentes: <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf" target="_blank" rel="noopener nofollow">INDEC</a>, <a href="https://www.infobae.com/economia/2026/12/15/la-inflacion-en-noviembre-fue-de-15-y-acumulo-319-en-los-ultimos-doce-meses/" target="_blank" rel="noopener nofollow">Infobae</a>.</li>
+<li>Los envases de las bebidas alcohólicas deben mostrar en un lugar visible la graduación alcohólica, además de las leyendas “Beber con moderación” y “Prohibida su venta a menores de 18 años”. Fuentes: <a href="https://www.argentina.gob.ar/normativa/nacional/norma-42480/texto" target="_blank" rel="noopener nofollow">Argentina.gob.ar (Ley 24.788)</a>, <a href="https://e-legis-ar.msal.gov.ar/htdocs/legisalud/migration/pdf/19328.pdf" target="_blank" rel="noopener nofollow">Ministerio de Salud de la Nación</a>.</li>
+<li>En 2025 se consumieron en Argentina 15,77 litros de vino per cápita, el valor más bajo del que se tiene registro, según datos del INV. Fuentes: <a href="https://www.ambito.com/negocios/los-argentinos-ya-no-toman-tanto-vino-2025-marco-el-record-menor-consumo-n6240002" target="_blank" rel="noopener nofollow">Ámbito</a>, <a href="https://www.infobae.com/economia/2026/01/29/cuanto-vino-tomaron-los-argentinos-en-2025-y-por-que-se-registro-un-record-negativo-para-la-actividad/" target="_blank" rel="noopener nofollow">Infobae</a>.</li>
+<li>En el segmento de la cerveza artesanal, el verano es la temporada más fuerte. Fuentes: <a href="https://www.cronista.com/negocios/pese-a-la-caida-del-consumo-por-la-ola-de-calor-subio-20-la-demanda-de-cerveza/" target="_blank" rel="noopener nofollow">El Cronista</a>, <a href="https://www.ambito.com/negocios/el-verano-empujo-la-cerveza-artesanal-que-estilos-se-venden-mas-precios-y-desafios-del-sector-n6242880" target="_blank" rel="noopener nofollow">Ámbito</a>.</li>
+</ol>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="mt-12 rounded-2xl bg-brand-dark p-8 sm:p-10 text-center">
+        <h2 class="text-2xl font-bold text-white mb-3">Ordená tus compras con ForkCast</h2>
+        <p class="text-gray-300 mb-6 max-w-lg mx-auto">Restaurantes: pedile a todos tus proveedores desde un solo lugar y compará precios, gratis. Distribuidoras: recibí pedidos ordenados por WhatsApp y web.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=sistema-distribuidora-bebidas" class="inline-flex items-center justify-center px-8 py-3.5 bg-brand-gold text-brand-dark font-semibold rounded-xl hover:bg-brand-gold-light transition-colors">
+            Empezar gratis
+          </a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-3.5 text-white font-semibold rounded-xl border border-gray-600 hover:border-brand-gold hover:text-brand-gold transition-colors">
+            <svg class="mr-2 w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribinos por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Related articles -->
+      
+    <section class="mt-16 pt-12 border-t border-gray-200">
+      <h2 class="text-2xl font-bold text-brand-dark mb-8">Más artículos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <a href="/proveedores" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #2A3C2E">ForkCast</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">ForkCast para proveedores: catálogo, pedidos y entregas</h3>
+          </div>
+        </a>
+
+        <a href="/blog/sistema-distribuidora-alimentos.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Sistema para distribuidoras de alimentos: qué exigirle</h3>
+          </div>
+        </a>
+
+        <a href="/blog/digitalizar-pedidos-proveedores.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Cómo la Digitalización de Pedidos a Proveedores Mejora la Operación de tu Restaurante</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+    </article>
+  </main>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="wpp-float" aria-label="Contactar por WhatsApp">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-brand-darker text-gray-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm">&copy; 2026 ForkCast. Todos los derechos reservados.</p>
+      <div class="flex gap-6 text-sm">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#contacto" class="hover:text-brand-gold transition-colors">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
