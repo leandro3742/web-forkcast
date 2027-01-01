@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de precios mayorista: cómo armarla y actualizarla</title>
+  <meta name="description" content="Qué datos incluir, cómo calcular cada precio, manejar condiciones por cliente y actualizar tu lista sin mandar un PDF nuevo cada semana.">
+  <meta name="keywords" content="lista de precios mayorista, restaurante, gastronomia, gestion, ForkCast">
+  <meta name="author" content="ForkCast">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.forkcast.tech/blog/lista-precios-mayorista.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.forkcast.tech/blog/lista-precios-mayorista.html">
+  <meta property="og:title" content="Lista de precios mayorista: cómo armarla y actualizarla">
+  <meta property="og:description" content="Qué datos incluir, cómo calcular cada precio, manejar condiciones por cliente y actualizar tu lista sin mandar un PDF nuevo cada semana.">
+  <meta property="og:image" content="https://www.forkcast.tech/forkcast-logo.png">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="ForkCast">
+  <meta property="article:published_time" content="2027-01-01">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lista de precios mayorista: cómo armarla y actualizarla">
+  <meta name="twitter:description" content="Qué datos incluir, cómo calcular cada precio, manejar condiciones por cliente y actualizar tu lista sin mandar un PDF nuevo cada semana.">
+  <meta name="twitter:image" content="https://www.forkcast.tech/forkcast-logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../forkcast-logo.png">
+  <link rel="apple-touch-icon" href="../forkcast-logo.png">
+
+  <!-- Structured Data — BlogPosting -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Lista de precios mayorista: cómo armarla y actualizarla",
+    "description": "Qué datos incluir, cómo calcular cada precio, manejar condiciones por cliente y actualizar tu lista sin mandar un PDF nuevo cada semana.",
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "author": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "ForkCast",
+      "url": "https://www.forkcast.tech",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.forkcast.tech/forkcast-logo.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.forkcast.tech/blog/lista-precios-mayorista.html"
+    },
+    "keywords": "lista de precios mayorista",
+    "wordCount": 2828,
+    "articleSection": "Proveedores"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              dark: '#2A3C2E',
+              darker: '#1E2E22',
+              green: '#4A8C5C',
+              gold: '#C9A84C',
+              'gold-light': '#D4B85A',
+              light: '#F5F5F0',
+              circle: '#3D5A42',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .article-content h2 { font-size: 1.5rem; font-weight: 700; color: #2A3C2E; margin-top: 2rem; margin-bottom: 0.75rem; line-height: 1.3; }
+    .article-content h3 { font-size: 1.25rem; font-weight: 600; color: #3D5A42; margin-top: 1.5rem; margin-bottom: 0.5rem; line-height: 1.4; }
+    .article-content p { margin-bottom: 1rem; line-height: 1.75; color: #374151; }
+    .article-content ul, .article-content ol { margin-bottom: 1rem; padding-left: 1.5rem; color: #374151; }
+    .article-content ul { list-style-type: disc; }
+    .article-content ol { list-style-type: decimal; }
+    .article-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+    .article-content strong { color: #2A3C2E; }
+    .article-content a { color: #4A8C5C; text-decoration: underline; }
+    .article-content sup a { text-decoration: none; font-weight: 600; }
+    .article-content ol.fuentes { font-size: 0.875rem; }
+
+    .wpp-float {
+      position: fixed; bottom: 24px; right: 24px; z-index: 100;
+      width: 60px; height: 60px; border-radius: 50%; background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .wpp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5); }
+  </style>
+  <!-- Google Analytics 4 (Consent Mode v2: sin cookies hasta que el visitante acepta) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    var fcConsent = null;
+    try { fcConsent = localStorage.getItem('fc_cookie_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      analytics_storage: fcConsent === 'granted' ? 'granted' : 'denied',
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-P26D808QF6');
+    // Eventos de conversión: clic en registro, WhatsApp y email
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('app.forkcast.tech/register') !== -1) gtag('event', 'sign_up_click', { link_url: h });
+      else if (h.indexOf('wa.me/') !== -1) gtag('event', 'contact_whatsapp', { link_url: h });
+      else if (h.indexOf('mailto:') === 0) gtag('event', 'contact_email', { link_url: h });
+    });
+    // Aviso de cookies: se muestra hasta que el visitante elige
+    document.addEventListener('DOMContentLoaded', function () {
+      if (fcConsent === 'granted' || fcConsent === 'denied') return;
+      var bar = document.createElement('div');
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-label', 'Aviso de cookies');
+      bar.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#2A3C2E;color:#F5F5F0;border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:14px/1.5 Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between';
+      bar.innerHTML = '<span style="flex:1 1 260px">Usamos cookies para medir cómo se usa el sitio. <a href="/legal/privacidad" style="color:#C9A84C;text-decoration:underline">Más información</a></span>' +
+        '<span style="display:flex;gap:8px"><button type="button" data-fc="denied" style="background:transparent;color:#F5F5F0;border:1px solid #3D5A42;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer">Rechazar</button>' +
+        '<button type="button" data-fc="granted" style="background:#C9A84C;color:#2A3C2E;border:0;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer">Aceptar</button></span>';
+      bar.addEventListener('click', function (e) {
+        var v = e.target.getAttribute && e.target.getAttribute('data-fc');
+        if (!v) return;
+        try { localStorage.setItem('fc_cookie_consent', v); } catch (err) {}
+        gtag('consent', 'update', { analytics_storage: v });
+        bar.remove();
+      });
+      document.body.appendChild(bar);
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P26D808QF6"></script>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 left-0 right-0 bg-brand-dark/95 backdrop-blur-sm border-b border-brand-circle/30 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+      <a href="/" class="text-xl font-bold text-white flex items-center gap-2">
+        <img src="../forkcast-logo.png" alt="ForkCast" class="h-8 w-8 rounded">
+        ForkCast
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="bg-brand-gold text-brand-dark px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-300 hover:text-brand-gold" aria-label="Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-brand-circle/30 bg-brand-dark">
+      <div class="px-4 py-4 space-y-3 text-sm font-medium text-gray-300">
+        <a href="/blog/" class="block hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="block hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="block hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="block hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#precios" class="block hover:text-brand-gold transition-colors">Precios</a>
+        <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="block bg-brand-gold text-brand-dark text-center px-4 py-2 rounded-lg hover:bg-brand-gold-light transition-colors font-semibold">Solicita una demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="pt-20 bg-brand-light">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <nav class="text-sm text-gray-500" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-brand-green transition-colors">Inicio</a>
+        <span class="mx-2">/</span>
+        <a href="/blog/" class="hover:text-brand-green transition-colors">Blog</a>
+        <span class="mx-2">/</span>
+        <span class="text-brand-dark font-medium">Proveedores</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Article -->
+  <main class="bg-brand-light pb-20">
+    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <header class="pb-8 border-b border-gray-200 mb-8">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wide px-3 py-1 rounded-full text-white" style="background-color: #5B8C8A">Proveedores</span>
+          <span class="text-sm text-gray-400">14 min de lectura</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-dark leading-tight">Lista de precios mayorista: cómo armarla y actualizarla</h1>
+        <div class="mt-4 flex items-center gap-4 text-sm text-gray-500">
+          <time datetime="2027-01-01">1 de enero de 2027</time>
+          <span>|</span>
+          <span>Por ForkCast</span>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <div class="article-content">
+        <p>Una <strong>lista de precios mayorista</strong> es el documento donde tu distribuidora informa qué vende, en qué presentación, a qué precio y con qué condiciones. Para armarla bien necesitás cuatro cosas: un catálogo ordenado con códigos, el costo de cada producto puesto en tu depósito, un margen definido por rubro y una fecha de vigencia visible. Para actualizarla sin mandar un PDF cada semana, tenés que pasar de un archivo que se reenvía a una única lista en línea, donde cambiás solo los productos que se movieron y avisás solo a quienes los compran.</p><p>En esta guía vas a ver cómo hacer las dos cosas, con cuentas completas que podés adaptar a tus números.</p><h2>Qué datos tiene que tener cada producto</h2><p>Una buena lista se lee sin llamar por teléfono. Si quien compra en un restaurante tiene que preguntarte si el precio es por kilo o por caja, a esa línea le falta información. Cada producto debería tener:</p><ul><li><strong>Código interno:</strong> único y estable. No lo cambies cuando cambia el precio ni lo reutilices si discontinuás un artículo.</li><li><strong>Descripción precisa:</strong> producto, variedad o corte, y estado (fresco, congelado, limpio, con hueso).</li><li><strong>Presentación:</strong> bolsa de 25 kilos, caja de 12 unidades, bidón de 5 litros.</li><li><strong>Unidad de venta:</strong> si se pide por bulto cerrado, por kilo o por unidad.</li><li><strong>Precio de la presentación y precio por unidad de medida:</strong> el segundo permite comparar envases de distinto tamaño.</li><li><strong>Pedido mínimo:</strong> solo cuando ese producto tiene uno distinto al general.</li><li><strong>Disponibilidad:</strong> disponible, sin stock o a pedido.</li></ul><p>En el encabezado van los datos que valen para toda la lista: fecha de vigencia, días de entrega por zona, horario de corte para tomar pedidos, compra mínima y formas de pago. Así no los repetís línea por línea.</p><p>Ordená por rubro y, dentro de cada rubro, por nombre. Conviene arrancar la descripción por el producto y no por el adjetivo: <em>Tomate triturado, lata</em> se encuentra más rápido que <em>Lata de tomate triturado</em>.</p><h2>Cómo calcular el precio a partir del costo</h2><p>Antes de pensar en el diseño, resolvé la planilla de costos. El precio de lista sale de ahí, y cada actualización futura también.</p><ol><li><strong>Calculá el costo puesto en depósito.</strong> Sumá al precio de compra el flete y los gastos directos de mover esa mercadería.</li><li><strong>Definí el margen por rubro.</strong> No hace falta que sea igual para todo: un producto que ocupa cámara o se vence rápido puede necesitar otro margen que uno seco.</li><li><strong>Aplicá la fórmula.</strong> Precio = costo puesto / (1 - margen).</li><li><strong>Redondeá con una regla fija.</strong> Por ejemplo, siempre a la centena más cercana.</li></ol><p>Ojo con una confusión que se come la rentabilidad: sumar un 25% al costo no es lo mismo que ganar un 25% sobre la venta.</p><p><strong>Ejemplo ilustrativo:</strong> comprás un bidón de aceite de 5 litros a $20.000 y gastás $1.000 por bidón en flete y manipuleo. Tu costo puesto es de $21.000. Con un margen del 25% sobre la venta, el precio es $21.000 / 0,75 = $28.000, es decir, $5.600 por litro. Te quedan $7.000 por bidón. Si en cambio le sumás un 25% al costo, el precio da $26.250, te quedan $5.250 y tu margen real sobre la venta es del 20%.</p><p>Guardá el costo y el margen en columnas separadas del precio, en una versión interna que no sale de tu empresa. Cuando cambie el costo, el precio nuevo va a salir de la fórmula y no de la memoria de alguien del equipo.</p><h2>Unidades y merma: que se pueda comparar</h2><p>En gastronomía, dos precios por kilo pueden referirse a cosas muy distintas. Un corte entero que después hay que limpiar no se compara directo con uno listo para porcionar. Si vendés las dos versiones, aclaralo en la descripción y prepará la cuenta: es un argumento de venta concreto.</p><p>La fórmula es: costo por kilo útil = precio por kilo / (1 - merma).</p><p><strong>Ejemplo ilustrativo:</strong> ofrecés lomo entero, en crudo y sin limpiar, a $24.000 el kilo, y lomo limpio a $28.500 el kilo. Si en la cocina la merma de limpieza del entero es del 20%, el kilo útil cuesta $24.000 / 0,80 = $30.000. Para obtener 10 kilos limpios hay que comprar 12,5 kilos en crudo, que suman $300.000. Comprando directamente 10 kilos limpios, el total es de $285.000. En este caso, la versión que parecía más cara ahorra $15.000, sin contar el tiempo de trabajo.</p><p>La merma depende del corte, de la pieza y de quien limpia, así que no la publiques como una promesa. Podés ofrecer una prueba: pesar la pieza antes y después de limpiarla en la cocina del cliente, y hacer la cuenta con ese resultado.</p><p>También definí cómo tratás los productos de peso variable. Si una horma o una pieza no pesa siempre lo mismo, publicá el precio por kilo y un peso aproximado por pieza, y aclará que el total se calcula con el peso entregado.</p><h2>Precios por cliente sin multiplicar los archivos</h2><p>Un bar que pide dos cajas por semana y un grupo con varios locales no necesariamente compran en las mismas condiciones. El problema aparece cuando cada acuerdo vive en un archivo aparte: a los pocos meses nadie sabe cuál es el vigente.</p><p>La salida es tener <strong>una lista base y reglas encima</strong>. La base guarda el precio general. Las reglas dicen a quién se le aplica otra condición y por qué. Tres tipos alcanzan para empezar:</p><ul><li><strong>Por volumen:</strong> el descuento depende de la cantidad pedida de un producto.</li><li><strong>Por grupo:</strong> una misma condición para clientes con un perfil parecido, como cafeterías o parrillas.</li><li><strong>Por acuerdo puntual:</strong> un precio pactado para un cliente y un producto, siempre con fecha de vencimiento.</li></ul><p>Antes de otorgar un descuento, calculá el piso: el precio mínimo al que te sirve vender.</p><p><strong>Ejemplo ilustrativo:</strong> una caja de 12 latas de tomate triturado tiene un costo puesto de $28.000 y un precio base de $36.000, o sea, $3.000 por lata. Definís esta escala: de 1 a 4 cajas, $36.000 cada una; de 5 a 9 cajas, 3% de descuento, $34.920; desde 10 cajas, 6% de descuento, $33.840. Si tu margen mínimo es del 15%, el piso es $28.000 / 0,85 = $32.941. El último escalón lo respeta: deja $5.840 por caja, un margen cercano al 17,3%. Un pedido de 10 cajas suma $338.400, contra $360.000 a precio base.</p><p>Con este esquema, cuando sube el costo modificás la base y los porcentajes se recalculan. Los acuerdos puntuales son los únicos que tenés que revisar uno por uno, y por eso conviene que sean pocos y con vencimiento.</p>
+      </div>
+      <!-- Mid CTA -->
+      <aside class="my-10 rounded-2xl border border-brand-gold/40 bg-white p-6 sm:p-8">
+        <p class="text-lg font-bold text-brand-dark">Recibí los pedidos de tus clientes ordenados</p>
+        <p class="mt-2 text-sm text-gray-600">Con ForkCast tus clientes te piden por WhatsApp o web con su lista de precios, y vos ves pedidos, stock y entregas en un solo lugar.</p>
+        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=mid&amp;utm_campaign=lista-precios-mayorista" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-gold text-brand-dark text-sm font-semibold hover:bg-brand-gold-light transition-colors">Empezar gratis</a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-gray-300 text-brand-dark text-sm font-semibold hover:border-brand-gold transition-colors">Escribinos por WhatsApp</a>
+        </div>
+      </aside>
+      <div class="article-content"><h2>Cada cuánto actualizar la lista</h2><p>Actualizar todo con la misma frecuencia tiene dos problemas: llegás tarde con lo que se mueve rápido y generás ruido con lo que no cambió. Los datos de 2026 muestran lo irregular que puede ser el ritmo. Los precios mayoristas acumularon una suba de 24,7% en los primeros once meses del año <sup><a href="#fuentes">1</a></sup>. Pero el recorrido no fue parejo: en abril, el índice mayorista subió 5,2% en un solo mes <sup><a href="#fuentes">2</a></sup>. En noviembre, en cambio, la inflación mayorista fue de 0% <sup><a href="#fuentes">3</a></sup>.</p><p>Y el promedio tampoco cuenta lo que pasa en cada rubro. Ese mismo noviembre, dentro de los precios mayoristas, los productos agropecuarios bajaron 3,4% y los pesqueros subieron 9,8% <sup><a href="#fuentes">4</a></sup>. Por eso, trasladar un porcentaje general a toda la lista puede dejarte caro en un producto y por debajo de tu margen en otro.</p><p>Una forma práctica de organizarte es dividir el catálogo en tres grupos, según cómo cambian <em>tus</em> costos:</p><ul><li><strong>Movimiento rápido:</strong> productos cuyo costo te cambia entre una compra y otra. Revisalos con cada ingreso de mercadería.</li><li><strong>Movimiento intermedio:</strong> productos con cambios espaciados. Fijá un día de revisión, por ejemplo cada quince días.</li><li><strong>Movimiento lento:</strong> productos estables. Revisalos una vez por mes o cuando tu proveedor te avise.</li></ul><p>Sumá un <strong>umbral de cambio</strong>: un porcentaje de variación del costo a partir del cual modificás el precio. Por debajo, lo absorbés; por encima, actualizás. Así evitás tocar la lista por diferencias mínimas.</p><p><strong>Ejemplo ilustrativo:</strong> vendés muzzarella a $12.000 el kilo con un costo puesto de $9.000, es decir, un margen del 25%. Tu umbral es del 3% y el costo sube 6%, a $9.540. Si no tocás el precio, el margen baja a 20,5%. Para volver al 25%, el precio pasa a $9.540 / 0,75 = $12.720. Si vendés 80 kilos por semana, demorar una semana la actualización equivale a resignar $57.600.</p><p>La regla tiene que funcionar en los dos sentidos. Si un costo baja y vos mantenés el precio viejo, le estás dejando la puerta abierta a otra distribuidora.</p><h2>Cómo pasar del PDF semanal a una lista viva</h2><p>El PDF tiene un defecto de origen: una vez enviado, no lo controlás más. Queda en un chat, se reenvía, se imprime y alguien hace un pedido con precios de hace tres semanas. Una lista viva es una sola versión en línea, que todo el mundo consulta en el mismo lugar y que siempre muestra el precio vigente.</p><p>Podés hacer la transición en cinco pasos:</p><ol><li><strong>Limpiá el catálogo.</strong> Eliminá duplicados, unificá nombres y asigná un código a cada producto. Si migrás el desorden, solo lo cambiás de lugar.</li><li><strong>Elegí una fuente única.</strong> Puede ser una planilla compartida de solo lectura o una plataforma de pedidos. Lo importante es que los precios se editen en un único lugar.</li><li><strong>Asigná responsables.</strong> Una persona carga los cambios y otra los controla antes de publicar. Revisá sobre todo ceros de más, comas corridas y unidades equivocadas.</li><li><strong>Probá con un grupo chico.</strong> Empezá con cinco clientes de confianza durante dos semanas y anotá qué preguntas repiten: ahí están los datos que faltan.</li><li><strong>Cortá el PDF con fecha.</strong> Avisá desde qué día deja de enviarse y compartí el enlace. Si mantenés los dos formatos sin límite, vas a tener dos versiones de la verdad.</li></ol><p>Si usás una planilla compartida, cuidá dos cosas: que no muestre costos ni márgenes en columnas ocultas, y que ningún cliente vea las condiciones de otro. Cuando manejás muchos precios diferenciados, la planilla empieza a quedar corta y conviene una herramienta que muestre a cada cliente solo lo suyo.</p><p>Guardá además un <strong>historial de cambios</strong> con producto, precio anterior, precio nuevo, fecha y motivo. Te sirve para responder un reclamo en un minuto y para ver qué productos ajustás todo el tiempo.</p><h2>Cómo avisar un cambio de precio</h2><p>Que la lista esté siempre actualizada no reemplaza el aviso. Quien maneja la compra de un restaurante necesita enterarse a tiempo para revisar un plato, ajustar un pedido o buscar un reemplazo. Un buen aviso es corto y dice solo lo que cambió.</p><ul><li><strong>Segmentá:</strong> escribile a quien compra ese producto, no a toda la agenda.</li><li><strong>Mostrá el antes y el después:</strong> un porcentaje suelto obliga a hacer la cuenta.</li><li><strong>Indicá desde cuándo rige:</strong> con día y, si hace falta, horario de corte.</li><li><strong>Incluí las bajas:</strong> si solo escribís para aumentar, tus mensajes se van a leer con desconfianza.</li><li><strong>Ofrecé una alternativa:</strong> otra presentación, otro corte u otra calidad, cuando la tengas.</li></ul><p><strong>Ejemplo ilustrativo:</strong> <em>Hola, te paso los cambios que rigen desde el lunes 8. Aceite, bidón de 5 litros: de $28.000 a $29.400 (sube 5%). Arroz, bolsa de 30 kilos: de $45.000 a $43.200 (baja 4%). El resto de lo que comprás sigue igual. Los pedidos confirmados hasta el sábado a las 12 mantienen el precio anterior.</em></p><p>Las bajas también se notan del otro lado del mostrador. En noviembre de 2026, el precio al consumidor de la papa cayó entre 16% y 23% en todas las regiones del país, excepto en la Patagonia <sup><a href="#fuentes">5</a></sup>. Si vendés un producto que se abarató a la vista de todo el mundo y tu lista no lo refleja, es razonable que te pregunten por qué. Conviene tener la respuesta lista, sea una baja de precio o una explicación de tu costo de compra.</p><h2>Qué precio vale: del pedido al remito</h2><p>Una discusión por precios puede nacer fuera de la lista, en el tiempo que pasa entre el pedido y la entrega. Definí por escrito una regla y comunicala igual a toda tu clientela. Una opción clara es que valga el precio vigente al confirmar el pedido, siempre que la entrega sea dentro de un plazo acordado.</p><p>La regla tiene que contemplar al menos estas situaciones:</p><ul><li><strong>Pedido confirmado antes de un aumento:</strong> qué precio se respeta y hasta qué fecha de entrega.</li><li><strong>Producto sin stock:</strong> si se reemplaza, quién lo aprueba y a qué precio.</li><li><strong>Diferencia de peso o cantidad:</strong> se cobra lo entregado, no lo pedido.</li><li><strong>Devolución en el momento:</strong> se anota en el remito antes de que se vaya el reparto.</li></ul><p><strong>Ejemplo ilustrativo:</strong> un restaurante confirma el viernes 20 kilos de cuadril a $18.000 el kilo, por un total estimado de $360.000. El lunes el precio pasa a $18.900, pero el pedido mantiene el valor confirmado. En la entrega se pesan 18,4 kilos. El total correcto es 18,4 x $18.000 = $331.200. Si alguien cobra lo pedido, hay $28.800 de más. Si alguien aplica el precio nuevo sobre lo entregado, el total da $347.760 y la diferencia es de $16.560.</p><p>Para evitarlo, el pedido tiene que guardar el precio con el que se confirmó, y el remito tiene que reflejar la cantidad real. Con esos dos datos, el reclamo se resuelve mirando un registro y no buscando mensajes viejos.</p><h2>Errores que conviene evitar</h2><ul><li><strong>Publicar sin fecha.</strong> Una lista sin vigencia puede circular durante meses como si fuera actual.</li><li><strong>Aumentar todo parejo por comodidad.</strong> Es rápido, pero desordena los márgenes y castiga productos cuyo costo no se movió.</li><li><strong>Cambiar la presentación sin avisar.</strong> Si la caja pasa de 12 a 10 unidades, decilo de forma explícita y mostrá el precio por unidad.</li><li><strong>Dejar productos sin stock como disponibles.</strong> Quien pide y no recibe tiene que salir a comprar de urgencia, y se va a acordar.</li><li><strong>Dar precios de palabra.</strong> Si alguien del equipo de ventas ofrece una condición especial, tiene que quedar cargada antes de tomar el pedido.</li></ul><p>Una rutina corta ayuda a sostener el orden. Antes de publicar cada cambio, controlá los productos modificados, mirá que ninguno quede por debajo de tu margen mínimo y abrí la lista desde un celular para verla como la ve tu cliente.</p><h2>Preguntas frecuentes</h2><h3>¿Conviene mostrar los precios en público o solo a clientes?</h3><p>Depende de cómo vendés. Si tenés un precio único, publicarlo te ahorra consultas. Si trabajás con condiciones diferenciadas, es más ordenado mostrar el catálogo a cualquiera y los precios solo a quienes ya tienen cuenta con vos.</p><h3>¿Puedo armar la lista en una planilla de cálculo?</h3><p>Sí, y es un buen punto de partida. Usá una versión interna con costos, márgenes y fórmulas, y otra de solo lectura para compartir. Cuando te cueste mantener las condiciones por cliente o copies pedidos a mano, es momento de evaluar otra herramienta.</p><h3>¿Con cuánta anticipación aviso un aumento?</h3><p>Con la suficiente para que el restaurante pueda hacer al menos un pedido con la información en la mano. Si entregás dos veces por semana, unos días pueden alcanzar. En productos que cambian con cada ingreso, acordá de antemano que rige el precio del día de la confirmación.</p><h3>¿Qué hago si un cliente pide con una lista vieja?</h3><p>Confirmale el precio vigente antes de preparar el pedido y mandale el enlace a la lista actual. Si fue un error tuyo, porque no avisaste, podés respetar el valor anterior por única vez y dejarlo anotado.</p><h3>¿Cómo manejo un producto con precio a confirmar?</h3><p>Usá esa leyenda solo en casos excepcionales y con un plazo de respuesta. Si la mitad de la lista dice <em>consultar</em>, dejó de cumplir su función. Otra opción es publicar un precio con vigencia corta, por ejemplo de 48 horas.</p><h2>Cómo ayuda ForkCast a ordenar tus precios</h2><p>ForkCast conecta a distribuidoras y restaurantes en un mismo lugar. Si vendés, podés manejar listas de precios por cliente, de modo que cada restaurante vea las condiciones que acordó con vos, y recibir los pedidos ordenados por WhatsApp y web. También podés organizar las entregas con repartidor y facturar lo realmente entregado, que es justo donde aparecen las diferencias de peso y cantidad que vimos antes.</p><p>Del otro lado, los restaurantes les compran a todos sus proveedores desde un solo lugar, comparan precios, reciben alertas cuando algo cambia y ven el costo por plato con los precios reales de sus compras. Para tu distribuidora, eso significa conversar con clientes que ya tienen la información a mano. Si querés empezar de a poco, elegí un rubro, cargalo con los criterios de esta guía y probalo con algunos clientes antes de pasar el resto del catálogo.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="fuentes">
+<li>Los precios mayoristas acumularon en Argentina una suba de 24,7% en los primeros once meses de 2026. Fuentes: <a href="https://www.lanacion.com.ar/economia/la-inflacion-mayorista-volvio-a-desacelerar-en-noviembre-y-cerro-el-mes-en-cero-nid17122026/" target="_blank" rel="noopener nofollow">La Nación</a>, <a href="https://www.cronista.com/economia-politica/inflacion-mayorista-los-precios-cayeron-en-noviembre-y-dos-sectores-fueron-clave-para-perforar-el-piso-del-0/" target="_blank" rel="noopener nofollow">El Cronista</a>.</li>
+<li>En abril de 2026, el índice de precios internos al por mayor subió 5,2% respecto del mes anterior. Fuentes: <a href="https://www.infobae.com/economia/2026/05/19/la-inflacion-mayorista-se-acelero-a-52-en-abril-y-duplico-al-ipc/" target="_blank" rel="noopener nofollow">Infobae</a>, <a href="https://www.cronista.com/economia-politica/la-inflacion-mayorista-fue-del-52-en-abril-el-petroleo-y-los-combustibles-empujaron-el-alza/" target="_blank" rel="noopener nofollow">El Cronista</a>.</li>
+<li>En noviembre de 2026, la inflación mayorista fue de 0%. Fuentes: <a href="https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/" target="_blank" rel="noopener nofollow">Infobae</a>, <a href="https://www.lanacion.com.ar/economia/la-inflacion-mayorista-volvio-a-desacelerar-en-noviembre-y-cerro-el-mes-en-cero-nid17122026/" target="_blank" rel="noopener nofollow">La Nación</a>.</li>
+<li>En noviembre de 2026, dentro de los precios mayoristas, los productos agropecuarios bajaron 3,4% y los pesqueros subieron 9,8%. Fuentes: <a href="https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/" target="_blank" rel="noopener nofollow">Infobae</a>, <a href="https://www.lanacion.com.ar/economia/la-inflacion-mayorista-volvio-a-desacelerar-en-noviembre-y-cerro-el-mes-en-cero-nid17122026/" target="_blank" rel="noopener nofollow">La Nación</a>.</li>
+<li>En noviembre de 2026, el precio al consumidor de la papa cayó entre 16% y 23% en todas las regiones del país, excepto en la Patagonia. Fuentes: <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf" target="_blank" rel="noopener nofollow">INDEC</a>, <a href="https://www.infobae.com/economia/2026/12/15/inflacion-de-noviembre-los-alimentos-traccionaron-la-baja-y-el-indicador-que-mas-mira-el-gobierno-cayo-a-minimos-en-nueve-anos/" target="_blank" rel="noopener nofollow">Infobae</a>.</li>
+</ol>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="mt-12 rounded-2xl bg-brand-dark p-8 sm:p-10 text-center">
+        <h2 class="text-2xl font-bold text-white mb-3">Ordená tus compras con ForkCast</h2>
+        <p class="text-gray-300 mb-6 max-w-lg mx-auto">Restaurantes: pedile a todos tus proveedores desde un solo lugar y compará precios, gratis. Distribuidoras: recibí pedidos ordenados por WhatsApp y web.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://app.forkcast.tech/register?utm_source=blog&amp;utm_medium=cta&amp;utm_campaign=lista-precios-mayorista" class="inline-flex items-center justify-center px-8 py-3.5 bg-brand-gold text-brand-dark font-semibold rounded-xl hover:bg-brand-gold-light transition-colors">
+            Empezar gratis
+          </a>
+          <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-3.5 text-white font-semibold rounded-xl border border-gray-600 hover:border-brand-gold hover:text-brand-gold transition-colors">
+            <svg class="mr-2 w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribinos por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Related articles -->
+      
+    <section class="mt-16 pt-12 border-t border-gray-200">
+      <h2 class="text-2xl font-bold text-brand-dark mb-8">Más artículos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <a href="/proveedores" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #2A3C2E">ForkCast</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">ForkCast para proveedores: catálogo, pedidos y entregas</h3>
+          </div>
+        </a>
+
+        <a href="/blog/listas-precios-por-cliente.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Listas de precios por cliente: cómo manejarlas bien</h3>
+          </div>
+        </a>
+
+        <a href="/blog/facturar-lo-entregado.html" class="group block rounded-2xl border border-gray-200 overflow-hidden hover:border-brand-green hover:shadow-lg transition-all">
+          <div class="h-32 flex items-center justify-center text-white text-sm font-semibold" style="background-color: #5B8C8A">Proveedores</div>
+          <div class="p-5">
+            <h3 class="text-base font-semibold text-brand-dark group-hover:text-brand-green transition-colors leading-snug">Facturar lo entregado: cómo resolver los faltantes</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+    </article>
+  </main>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/59898361013?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20saber%20m%C3%A1s%20sobre%20ForkCast" target="_blank" rel="noopener" class="wpp-float" aria-label="Contactar por WhatsApp">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="py-8 bg-brand-darker text-gray-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm">&copy; 2026 ForkCast. Todos los derechos reservados.</p>
+      <div class="flex gap-6 text-sm">
+        <a href="/blog/" class="hover:text-brand-gold transition-colors">Blog</a>
+        <a href="/#restaurantes" class="hover:text-brand-gold transition-colors">Restaurantes</a>
+        <a href="/#franquicias" class="hover:text-brand-gold transition-colors">Franquicias</a>
+        <a href="/#proveedores" class="hover:text-brand-gold transition-colors">Proveedores</a>
+        <a href="/#contacto" class="hover:text-brand-gold transition-colors">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
